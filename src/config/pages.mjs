@@ -6,7 +6,7 @@ const sectionDescriptions = {
   catalogue: 'Browse and print the Contrive_System electrical panel catalogue.',
   blog: 'Read about control panel selection and preparing an electrical panel enquiry.',
   contact: 'Prepare a project enquiry for Contrive_System.',
-  quote: 'Create and download a brief for a Contrive_System quote.',
+  quote: 'Send your electrical panel requirements to Contrive_System and request a project quote.',
 };
 
 const mainPages = [

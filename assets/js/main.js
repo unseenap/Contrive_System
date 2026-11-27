@@ -216,22 +216,55 @@ const form = document.querySelector('#quote-form');
 if (form) {
   const title = productLink?.textContent;
   const submit = form.querySelector('button[type="submit"]');
+  const submitLabel = submit.querySelector('.btn-17-text') ?? submit;
+  const status = document.querySelector('#quote-status');
+  const fields = [...form.querySelectorAll('input, textarea')];
+  let submitting = false;
   if (title && !document.querySelector('#requirements').value) {
     document.querySelector('#requirements').value = 'Panel type: ' + title + '\n';
   }
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const details = Array.from(new FormData(form), ([label, value]) => label + ': ' + value.trim());
-    const file = new Blob(['Contrive_System project enquiry\n\n' + details.join('\n\n')], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(file);
-    const download = document.createElement('a');
-    download.href = url;
-    download.download = 'Contrive_System-enquiry.txt';
-    document.body.append(download);
-    download.click();
-    download.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-    document.querySelector('#quote-status').textContent = 'Your enquiry brief is ready to share.';
+    if (submitting || !form.reportValidity()) return;
+    submitting = true;
+    const data = new FormData(form);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
+    submit.disabled = true;
+    submitLabel.textContent = 'Sending…';
+    fields.forEach((field) => { field.readOnly = true; });
+    form.setAttribute('aria-busy', 'true');
+    status.textContent = 'Sending your enquiry…';
+    status.dataset.state = 'pending';
+    try {
+      const response = await fetch(form.action, {
+        method: form.method,
+        body: data,
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
+      });
+      if (!response.ok) {
+        const result = await response.json().catch(() => ({}));
+        const errors = Array.isArray(result.errors)
+          ? result.errors.map((error) => error.message).filter((message) => typeof message === 'string').join(' ')
+          : '';
+        throw new Error(errors || 'Your enquiry could not be sent. Please try again.');
+      }
+      form.reset();
+      status.textContent = 'Thank you. Your enquiry has been sent to Contrive_System.';
+      status.dataset.state = 'success';
+    } catch (error) {
+      status.textContent = error instanceof TypeError || error.name === 'AbortError'
+        ? 'We could not confirm delivery. Please check your connection and try again.'
+        : error.message;
+      status.dataset.state = 'error';
+    } finally {
+      clearTimeout(timeout);
+      submitting = false;
+      fields.forEach((field) => { field.readOnly = false; });
+      submit.disabled = false;
+      submitLabel.textContent = 'Send enquiry';
+      form.removeAttribute('aria-busy');
+    }
   });
-  submit.disabled = false;
 }

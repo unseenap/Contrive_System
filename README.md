@@ -46,7 +46,7 @@ Open [localhost:4317](http://localhost:4317) in your browser. You can also open 
 | Equipment gallery | Open illustrative panel and facility images in a larger viewer |
 | Project guidance | Read selection articles and expand answers to common planning questions |
 | Printable catalogue | Print the product range or save it as a PDF through the browser |
-| Enquiry brief | Complete a form and download the project details as a text file |
+| Quote enquiries | Send project requirements and contact details through Formspree |
 | Accessible motion | Use keyboard controls and browse with reduced motion preferences |
 
 ## Project map
@@ -127,7 +127,7 @@ CSS, JavaScript, and image assets are used directly. Refresh the browser after e
 ## Current status
 
 - The site includes eight main destinations, 27 product pages, and three individual articles.
-- The enquiry form downloads a project brief. Direct delivery requires a company contact address or a submission service.
+- Enquiry forms submit to the configured Formspree endpoint, with loading, success, and error feedback. Native form submission also works when JavaScript is unavailable.
 - Equipment and facility imagery is illustrative.
 - Company contact details, certifications, and testimonials can be added when supplied.
 

@@ -672,17 +672,16 @@
     
     <section class="quote-section" id="quote">
       <div class="wrap quote-layout">
-        <div><p class="quote-label">Get a quote</p><h2>Tell us about your panel project.</h2><p>Tell us what you need to control, protect or distribute. Include the panel rating, installation environment and project timeline.</p><p class="quote-note">Download your completed enquiry to keep and share with your project team.</p></div>
-        <form id="quote-form">
+        <div><p class="quote-label">Get a quote</p><h2>Tell us about your panel project.</h2><p>Tell us what you need to control, protect or distribute. Include the panel rating, installation environment and project timeline.</p><p class="quote-note">Send your requirements to Contrive_System with your contact details so we can follow up.</p></div>
+        <form id="quote-form" action="https://formspree.io/f/xzerwnql" method="POST">
           <div class="form-fields">
             <label>Name<input name="Name" autocomplete="name" placeholder="Your name" required maxlength="120"></label>
             <label>Phone number<input name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number" required maxlength="40"></label>
-            <label>Email<input name="Email" type="email" autocomplete="email" placeholder="Your email address" required maxlength="180"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" placeholder="Your email address" required maxlength="180"></label>
             <label>Company or site address<input name="Address" autocomplete="street-address" placeholder="Company or site address" maxlength="220"></label>
-            <label class="field-wide">Project requirements<textarea id="requirements" name="Project requirements" rows="4" placeholder="Panel type, ratings, installation site or timeline" required maxlength="4000"></textarea></label>
+            <label class="field-wide">Project requirements<textarea id="requirements" name="message" rows="4" placeholder="Panel type, ratings, installation site or timeline" required maxlength="4000"></textarea></label>
           </div>
-          <button class="button btn-17" type="submit" disabled><span class="btn-17-text-container"><span class="btn-17-text">Download enquiry</span></span></button>
-          <noscript><p class="quote-note">Enable JavaScript to download your enquiry.</p></noscript>
+          <button class="button btn-17" type="submit"><span class="btn-17-text-container"><span class="btn-17-text">Send enquiry</span></span></button>
           <p id="quote-status" role="status"></p>
         </form>
       </div>
