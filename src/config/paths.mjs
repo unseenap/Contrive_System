@@ -22,6 +22,9 @@ const assetPaths = {
   'mobile-navigation.js': 'assets/js/mobile-navigation.js',
   'home.js': 'assets/js/home.js',
   'assets/contrive-symbol.png': 'assets/images/brand/contrive-symbol.png',
+  ...Object.fromEntries(['contrive-symbol.svg', 'favicon.ico', 'favicon-16x16.png',
+    'favicon-32x32.png', 'apple-touch-icon.png', 'site.webmanifest'].map(name =>
+    ['assets/' + name, 'assets/images/brand/' + name])),
 };
 const imageGroups = {
   products: ['amf', 'apfc', 'changeover', 'distribution', 'hvac', 'mcc', 'pcc', 'vfd'],

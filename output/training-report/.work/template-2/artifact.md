@@ -1,0 +1,15 @@
+# PDF template layout contract
+Reference: D:\Downloads\Sanjana_Chatterjee_Industrial_Training_Report (1).pdf
+SHA256: aaee41427fe8c03bf7016f60c1848759c35155933475b354b3dc66e4750e52be
+Pages: 25; all pages rendered in this directory and four contact sheets inspected.
+PDF supplies visual evidence only; no editable DOCX or source styles exist. Reconstruct editable Word elements rather than embedding another student's pages.
+
+Page system: A4 portrait 595.3 x 841.89 pt. Main text begins x54.1 and ends about544.2, top54.8. Use left54.1 right51.1 top54 bottom54 pt. Roman uppercase front matter, hidden cover folio, Arabic body starts1. Footer centred aroundy795. No running header, frame or coloured chapter chrome.
+Typography: Liberation Serif in PDF, reconstructed with metrically corresponding Times New Roman. Normal11pt black justified, approximately12.65pt line height,6pt paragraph gap. Main section headings14pt bold centred; subsections12pt bold left. Preliminary titles13pt. Main title15pt black without underline per document title rule; section underlining follows reference. Captions10pt centred. Tables10.5pt, grey E7E6E6 headers, thinblack rules, tightpadding.
+Cover: centred title and short submission description, CSEdegree, university emblem1.6in, student and roll, supervisor, company and topic, school and university lines. Keep known year2026; do not copy another student's degree,batch,employer or faculty rank.
+Declaration: small emblem centred, school/university, declarationtitle, paragraphs, threecolumn name/roll/signaturetable, faculty guide block and blanksignature/date lines. No borrowed signature or false certification.
+Sequence: cover,declaration,acknowledgement,abstract,completionletter,offerletter,tableofcontents,body. Adapt tasks to the one actual company website. Intro/background/objectives/scope;taskdescription/software/tools/features/design/process/output/screenshots;limitations/outcome;conclusion/futurework;references. Otherstudent's employers and projects removed. Keep genuinecertificate andoffer intact.
+Contents: bordered threecolumn S.NO/HEADING/PAGENO table withgreyheader, boldsectionrows and page-reference fields. Figurelist not presentinreference; screenshotcaptions retained inline. Abbreviations explained insoftwaretable andtext asrelevant.
+Screenshots: preserve all11 fromcurrentreport, two desktop imagesperpage andpairedmobileimages. Do not copy the small reference's 8screen collage because websitecaptureaspectratio requiresmore space forlegibility. Captions numbered andbookmarked.
+Content: use verifiedreport JSON and existingreport frontmatter. No SuperPannel mentionorURL. Preserve student Abhishek Prajapati,235UCS006,GBU,B.TechCSE,Dr.RakeshKumar;ContriveSystem,60days11Septemberto10November2026. No fabricated backend,deploymentaccount,performancebenchmarkorcertificate.
+Fidelity gates: inspecteveryfinalpage, comparecover,declaration,contents,tables,body andscreens toreferencepatterns, updateallWordfields, assertallidentityand11screens retainedandnootherstudent/companycontent, sourcePDFhashunchanged.

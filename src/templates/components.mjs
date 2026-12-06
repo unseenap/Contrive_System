@@ -75,7 +75,7 @@ function inner(title, content) {
 
 const footer = `
   <div class="wrap footer-grid">
-    <div><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/contrive-symbol.png" alt="" width="52" height="52"><span><strong>Contrive<span>_</span>System</strong><small>ELECTRICAL CONTROL PANELS</small></span></a><p>Power distribution. Motor control. Industrial automation.</p></div>
+    <div><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/contrive-symbol.svg" alt="" width="52" height="52"><span><strong>Contrive<span>_</span>System</strong><small>ELECTRICAL CONTROL PANELS</small></span></a><p>Power distribution. Motor control. Industrial automation.</p></div>
     <div><h2>Our Products</h2>${products.slice(3, 8).map(([id, title]) => '<a href="' + link(id) + '">' + title + '</a>').join('')}</div>
     <div><h2>Quick Links</h2><a href="index.html">Home</a><a href="about.html">About Us</a><a href="gallery.html">Gallery</a><a href="catalogue.html">Catalogue</a><a href="contact.html">Contact</a></div>
     <div><h2>Contact Us</h2><p>Prepare a brief for your electrical panel requirement.</p><a class="button" href="quote.html">Get a quote</a></div>

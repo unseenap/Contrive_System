@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/brand/contrive-symbol.png" alt="Contrive_System circuit monogram" width="88" height="88">
+<img src="assets/images/brand/contrive-symbol.svg" alt="Contrive System original light bulb logo" width="88" height="88">
 
 # Contrive_System
 
@@ -123,6 +123,12 @@ Contrive_System/
 The build creates <code>index.html</code> and the HTML under <code>pages/</code>, including missing output directories. Generated HTML is overwritten on each build, so make lasting content and layout changes in <code>src/</code>.
 
 CSS, JavaScript, and image assets are used directly. Refresh the browser after editing them. Relative links are calculated for each generated page, supporting both local folders and static hosting.
+
+### Brand assets
+
+The header, footer and SVG favicon use `assets/images/brand/contrive-symbol.svg`, traced from the supplied `contrive-original.jpeg`. The white background, orange rings, black bulb and C are retained. The JPEG is only 144 × 148 pixels, so the vector follows its visible contours; it cannot recover detail beyond that source resolution.
+
+The same SVG supplies the 512px PNG, 16px and 32px PNG favicons, multi-size ICO, 180px Apple touch icon, and 192px/512px Android icons referenced by `site.webmanifest`. To regenerate, run `python scripts/build-brand-assets.py` (requires NumPy, OpenCV, Pillow, Playwright and installed Google Chrome), then `node scripts/build.mjs`. Normal website builds require only Node.js.
 
 ## Current status
 

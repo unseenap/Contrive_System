@@ -1,0 +1,567 @@
+PAGE 1
+UI/UX & WEB DEVELOPMENT INDUSTRIAL TRAINING
+An industrial training report for the evaluation and partial fulfilment of the
+requirement for the award of the degree of
+B.TECH INFORMATION TECHNOLOGY
+2023–2027
+Submitted by-
+SANJANA CHATTERJEE - 235/UIT/036
+UNDER THE SUPERVISION OF
+MR. HARISH CHANDRA PRASAD
+(ASSISTANT PROFESSOR, SoICT)
+Internship and Industrial Training at NTPC LIMITED, SIMHADRI
+Topic: UI/UX & WEB DEVELOPMENT
+SCHOOL OF INFORMATION AND COMMUNICATION TECHNOLOGY
+GAUTAM BUDDHA UNIVERSITY
+GREATER NOIDA – 201312, GAUTAM BUDDHA NAGAR,
+UTTAR PRADESH, INDIA
+
+PAGE 2
+SCHOOL OF INFORMATION & COMMUNICATION TECHNOLOGY
+GAUTAM BUDDHA UNIVERSITY, GREATER NOIDA
+CANDIDATE DECLARATION
+I, Sanjana Chatterjee, Roll Number 235/UIT/036, a student of the B.Tech. (INFORMATION
+TECHNOLOGY) degree programme at GAUTAM BUDDHA UNIVERSITY, hereby declare that this
+Industrial Training Report entitled “UI/UX & WEB DEVELOPMENT” is an authentic and truthful record of
+my work. The internship and industrial training was undertaken with NTPC LIMITED, Simhadri Super
+Thermal Power Station, Visakhapatnam, in the IT Department, as a Full Stack and UI/UX Developer
+Intern, for a period of 4 weeks, commencing on 01/06/2026 and concluding on 30/06/2026. The project
+completed during this training was titled “HR SHIFTWISE ATTENDANCE PORTAL”. This report is
+submitted in partial fulfilment of the academic requirements for the award of the degree of Bachelor of
+Technology (B.Tech.) in Information Technology.
+The report presents the training background, objectives, scope, technology stack, development process and
+project output. It also documents the ongoing internship at Correm Advisory India Private Limited,
+Connaught Place (from 02/11/2026), and the ongoing internship at Hidani Tech (from 01/09/2026). I have
+reviewed the contents and take full academic and intellectual responsibility for the accuracy of the information,
+methodology and conclusions presented in this report.
+NAME ROLL NO SIGNATURE
+SANJANA CHATTERJEE 235/UIT/036
+This is to certify that the above statement made by the candidate is correct to the best of my knowledge and
+belief. However, responsibility for any plagiarism-related issue solely rests with the student.
+Signature of the Supervisor:
+Mr. Harish Chandra Prasad
+(Assistant Professor, SoICT)
+Date: 28/11/2026
+Place: Greater Noida
+I
+
+PAGE 3
+ACKNOWLEDGEMENT
+I would like to express my sincere gratitude to NTPC Limited, Simhadri Super Thermal Power Station, and
+the NTPC Regional Learning Institute, Visakhapatnam, for providing me with the opportunity to undertake
+an internship and industrial training in the IT Department. The training gave me the opportunity to design and
+build the HR Shiftwise Attendance Portal and to understand how a complete web application is planned,
+developed and connected from the user interface to the database.
+I am sincerely thankful to my industry mentors for their guidance and feedback: Mr. Samrat Banik, AGM,
+NTPC Limited; Mrs. Renuka Madireddy, Supervisor, IT Department, NTPC Limited; and Mr. Debnath
+Mahapatra, Head of Technology, Hidani Tech. I also thank the HR and IT teams at NTPC for explaining the
+attendance approval process and the technical environment.
+I express my sincere thanks to my academic supervisor, Mr. Harish Chandra Prasad (Assistant Professor,
+SoICT), for his guidance and support during the preparation of this industrial training report. His academic
+guidance helped me approach the report in a structured manner and relate the training to practical software
+development.
+I would also like to thank the HOD of the Department of Information Technology, Mr. Akash Kumar, and the
+faculty members of Gautam Buddha University and the School of Information and Communication Technology
+for their encouragement and for providing the academic environment necessary for practical learning.
+I am also thankful to the teams at Correm Advisory and Hidani Tech for the opportunity to work on their
+products and gain practical experience in UI/UX design.
+Finally, I am grateful to my family and friends for their constant encouragement, cooperation and support
+throughout the training period and during the preparation of this report.
+SANJANA CHATTERJEE
+II
+
+PAGE 4
+ABSTRACT
+This industrial training report summarises the internship and industrial training undertaken by Sanjana
+Chatterjee at NTPC Limited, Simhadri Super Thermal Power Station, Visakhapatnam, in the IT Department, as
+a Full Stack and UI/UX Developer Intern. The training was carried out from 1 June 2026 to 30 June 2026, with a
+duration of 4 weeks. The project named on the completion certificate is the HR Shiftwise Attendance Portal.
+The portal is a secure, role-based web application that replaces the email-based routing of departmental
+attendance sheets with a structured approval workflow. The Deputy General Manager (DGM) uploads the
+attendance sheet in Excel format, the Head of Department (HOD) approves or rejects it with remarks, and
+approved sheets become available to HR Personnel for download and processing. Every status change is
+recorded in the database.
+The complete UI and full stack were developed during the training. The frontend was built using React 18 with
+Vite and Tailwind CSS, and the backend using Node.js and Express.js with Multer middleware for file uploads,
+Microsoft SQL Server as the database, and JSON Web Tokens (JWT) with bcrypt for authentication. The project
+followed the Waterfall methodology, all 15 test cases passed, and the system has been submitted to NTPC
+management for approval before deployment.
+The report also documents two further internships: an ongoing UI/UX Developer internship at Correm Advisory
+India Private Limited, Connaught Place (2 November 2026 – 2 January 2027), involving an app suite with a
+consistent UI, an HRMS portal and a Kanban board; and an ongoing UI/UX internship with a performance-based
+PPO at Hidani Tech (Servehunt Services Pvt. Ltd.), from September 2026 to present, involving the WeApply
+Jobs portal and the Hidani Tech website.
+III
+
+PAGE 5
+COMPLETION LETTER
+IV
+
+PAGE 6
+OFFER LETTER – CORREM ADVISORY
+V
+
+PAGE 7
+OFFER LETTER – CORREM ADVISORY
+VI
+
+PAGE 8
+OFFER LETTER – HIDANI TECH
+VII
+
+PAGE 9
+OFFER LETTER – HIDANI TECH
+VIII
+
+PAGE 10
+TABLE OF CONTENTS
+S.NO HEADING PAGE NO.
+1 INTRODUCTION
+1.1 ABOUT UI/UX & WEB DEVELOPMENT 1
+1.2 BACKGROUND 2
+1.3 OBJECTIVE 3
+1.4 SCOPE 4
+2 TASK DESCRIPTION
+2.1 HR SHIFTWISE ATTENDANCE PORTAL – NTPC 5
+2.1.1 SOFTWARE REQUIREMENTS 6
+2.1.2 OBJECTIVE OF THE PROJECT 7
+2.1.3 TOOLS AND FEATURES 7
+2.1.4 PROCESS AND IMPLEMENTATION 8
+2.1.5 PROJECT OUTPUT AND ANALYSIS 9
+2.2 CORREM ADVISORY – UI/UX INTERNSHIP 11
+2.3 HIDANI TECH – UI/UX INTERNSHIP 12
+3 LIMITATIONS AND CHALLENGES 13
+4 OUTCOME 13
+5 CONCLUSION 14
+6 REFERENCES 15
+IX
+
+PAGE 11
+INTRODUCTION
+1.1 About UI/UX & Web Development
+UI/UX and web development together cover the complete process of creating a web application: designing how
+it looks and how users move through it, and building both the visible part of the application and the systems that
+run behind it. The frontend is the part users see and interact with, such as pages, forms, buttons and tables. The
+backend handles the logic of the application, processes requests, stores data and returns results to the frontend. A
+full stack developer works across both layers and ensures that they communicate correctly.
+Modern frontends are commonly built with component-based libraries such as React. In React, the interface is
+divided into reusable components, each managing its own structure and behaviour. Build tools such as Vite
+provide a fast development server and optimised production builds, and styling frameworks such as Tailwind
+CSS provide utility classes that keep layouts, spacing, colours and responsive behaviour consistent across pages.
+The backend is often built using Node.js with the Express.js framework, which provides routing for API
+endpoints and support for middleware. Middleware are functions that run between a request and its response,
+and can be used for tasks such as checking access or handling file uploads. Multer is an Express.js middleware
+that handles multipart form data, the format used when files are uploaded through a web form.
+Data is stored in a database. Relational databases such as Microsoft SQL Server store information in tables with
+defined columns and relationships, and use SQL queries to insert, update and retrieve records. Applications that
+handle organisational data also need security: JSON Web Tokens (JWT) are commonly used to authenticate
+users, and password hashing libraries such as bcrypt protect stored credentials.
+A Human Resource Management System (HRMS) is software used by organisations to manage employee-
+related processes. Attendance management is one of its core functions, as it affects payroll, leave records and
+compliance. Moving attendance approval to a web portal replaces scattered emails and manual follow-ups with a
+single, trackable process.
+User interface (UI) and user experience (UX) design are closely linked to development. UI design deals with the
+visual layout, typography, colours and components of a screen, while UX design focuses on how users move
+through the application and complete their tasks. Clear user flows and consistent components make an
+application easier to use and reduce errors.
+The HR Shiftwise Attendance Portal developed during this training follows this approach by combining a React,
+Vite and Tailwind CSS frontend with a Node.js and Express.js backend, Multer middleware, JWT authentication
+and a Microsoft SQL Server database. The project covered the complete UI and the full stack, from designing
+screens to connecting them with the backend and database.
+1
+
+PAGE 12
+BACKGROUND
+1.2) The background of this industrial training and its relevance to the field of UI/UX & Web Development can
+be understood through the following points:
+1. Digital Transformation of Organisational Processes
+○ Organisations increasingly move routine processes such as attendance approval from emails and
+paper to web-based systems.
+○ Web portals give every user a single place to check the status of a task and reduce manual follow-ups.
+○ This has increased the demand for developers who can build complete, reliable and secure web
+applications.
+2. The Existing Attendance Process at NTPC
+○ Departmental attendance sheets were compiled in Microsoft Excel and emailed by the DGM to the
+HOD, who forwarded approved sheets to HR.
+○ This email-based process had no centralised tracking, no formal audit trail and no structured way of
+recording rejection remarks.
+○ Missed emails and multiple revised versions of the same sheet caused delays and confusion at the HR
+end.
+3. Industry Need for Full Stack Skills
+○ Academic learning provides a foundation in programming, databases and web technologies, while
+practical projects help apply these concepts to real requirements.
+○ Skills such as interface design, API development, database design, security and integration are
+important parts of a full stack workflow.
+○ Training provides an opportunity to practise these skills on a project with real users and a defined
+purpose.
+4. Role of the Chosen Technology Stack
+○ React, Vite and Tailwind CSS support building responsive, component-based interfaces with
+consistent styling.
+○ Node.js and Express.js provide the API layer, Multer handles Excel file uploads, and JWT with bcrypt
+secures user access.
+○ Microsoft SQL Server provides structured storage for users, departments, files and their approval
+status.
+5. Purpose Behind the Industrial Training
+○ The internship and industrial training at NTPC Simhadri focused on UI/UX & Web Development in
+the IT Department, with the HR Shiftwise Attendance Portal as the project.
+○ The project provided a practical context for designing user interfaces, building backend services and
+working with a database.
+○ It also supported the development of documentation, problem-solving and communication with
+stakeholders.
+2
+
+PAGE 13
+OBJECTIVE
+1.3) The primary objectives of this industrial training were to develop practical skills in UI/UX & Web
+Development by building the HR Shiftwise Attendance Portal. The training focused on understanding the
+attendance approval process, designing the interface, building a secure backend and connecting the application
+to a database. The major objectives included the following:
+1. To Understand Organisational Requirements
+○ Understand the roles of the DGM, HOD and HR Personnel in the attendance approval process at
+NTPC.
+○ Translate the process into functional and non-functional requirements for the portal.
+2. To Design the User Interface and User Experience
+○ Design the complete UI of the portal, including role-based dashboards for the DGM, HOD and HR
+Personnel.
+○ Plan clear user flows for uploading, reviewing, approving, rejecting and downloading attendance
+sheets.
+3. To Develop the Frontend
+○ Build the interface as a single page application using React 18, Vite and Tailwind CSS.
+○ Connect the interface to the backend through Axios API calls.
+4. To Develop a Secure Backend and Database
+○ Build REST API endpoints using Node.js and Express.js, and handle Excel uploads using Multer.
+○ Implement JWT authentication, bcrypt password hashing and role-based access control.
+○ Design the Microsoft SQL Server database for users, departments and files.
+5. To Test and Validate the Application
+○ Test login, authentication, upload and approval workflows against defined test cases.
+○ Fix issues found during testing and review the interface for consistency.
+6. To Document the Work
+○ Develop the ability to document the objective, technology stack, development process, output and
+limitations of a software project in a clear report.
+3
+
+PAGE 14
+SCOPE
+1.4) The scope of this industrial training focuses on UI/UX & Web Development, with the HR Shiftwise
+Attendance Portal as the project. The portal is scoped as an attendance sheet approval and routing system; it does
+not cover biometric integration, leave management, shift scheduling or payroll processing. The key elements of
+the scope are as follows:
+1. Scope of Requirement Understanding
+○ Understanding the existing email-based attendance process and its limitations.
+○ Identifying the three user roles – DGM, HOD and HR Personnel – and the tasks each role performs.
+2. Scope of UI/UX Design
+○ Designing the complete user interface, including the login page, home page and role-based screens.
+○ Planning user flows so that each role can complete its tasks in a clear sequence.
+3. Scope of Frontend Development
+○ Building reusable React components with role-based routing.
+○ Applying Tailwind CSS for consistent styling and responsive layouts.
+4. Scope of Backend, Security and Database
+○ Developing Express.js API routes for authentication, upload, approval and download.
+○ Restricting uploads to Excel files using Multer, and securing access using JWT, bcrypt and role
+checks.
+○ Designing Microsoft SQL Server tables and queries, with department-level filtering of files.
+5. Scope of Testing and Reporting
+○ Testing the authentication and approval workflows and recording the results.
+○ Preparing project documentation covering the objective, technology stack, process, output, limitations
+and learning outcomes.
+4
+
+PAGE 15
+TASKS DESCRIPTION
+2.1 TASK 1: HR SHIFTWISE ATTENDANCE PORTAL – NTPC
+The main project documented in the completion certificate is “HR Shiftwise Attendance Portal”, developed in
+the IT Department of NTPC Limited, Simhadri Super Thermal Power Station, Visakhapatnam. The complete UI
+and full stack of the portal were developed during the training, in the role of Full Stack and UI/UX Developer
+Intern.
+The portal replaces the email-based routing of departmental attendance sheets with a structured workflow. The
+DGM uploads the attendance sheet in Excel format; the system routes it to the HOD of that department; the HOD
+approves or rejects it, with remarks required on rejection; and approved sheets become available to HR
+Personnel, who download them and mark them as processed.
+The portal provides a separate dashboard for each role. The DGM can upload sheets and view uploaded files
+with their status, the HOD can approve pending sheets and view approved ones, and HR Personnel can view and
+download approved sheets. All users can change their password, and the home page provides upload guidelines
+and the prescribed attendance format for download.
+This task demonstrates how a complete web application is built, from interface design to database storage and
+security. The following sections describe the software requirements, tools and features, implementation
+workflow and final output in more detail.
+5
+
+PAGE 16
+2.1.1 Software Requirements
+The project required frontend and backend technologies, a database and security libraries for building,
+connecting and testing the portal. The following table summarises the main tools and their purpose:
+Tool / Software Purpose
+React 18 Building the user interface as a component-based single page application.
+Vite Development server and optimised production build.
+Tailwind CSS Utility-first styling for consistent, responsive layouts.
+Axios Sending HTTP requests from the frontend to the API.
+Node.js JavaScript runtime for the backend server.
+Express.js Building the REST API and applying middleware.
+Multer Middleware for handling Excel file uploads.
+Microsoft SQL Server Relational database for users, departments and files.
+JSON Web Token (JWT) Stateless authentication with 8-hour token expiry.
+bcrypt Hashing user passwords before storage.
+Figma Designing the UI, screen layouts and user flows before development.
+Web Browser Running, viewing and testing the portal.
+These tools and resources formed the basis for designing, developing and testing the HR Shiftwise Attendance
+Portal.
+6
+
+PAGE 17
+2.1.2 Objective of the Project
+The main objective of the HR Shiftwise Attendance Portal is to replace the email-based attendance approval
+process with a secure, centralised and trackable web application. The project aimed to:
+• Allow the DGM to upload departmental attendance sheets in Excel (.xlsx) format.
+• Route each uploaded sheet automatically to the HOD of the respective department.
+• Allow the HOD to approve or reject sheets, with mandatory remarks on rejection.
+• Make approved sheets available to HR Personnel for download and processing.
+• Record every status change (Pending, Approved, Rejected, Processed) in the database.
+• Secure the portal using JWT authentication, bcrypt hashing and role-based access control.
+These objectives give every user real-time visibility of each sheet’s status and provide a complete record of
+decisions.
+2.1.3 Tools and Features
+The portal combines the technologies above into the following features:
+Table 2.1.3 – Tools and Features Used
+Feature Purpose in the Portal
+Employee ID and password login with JWT; each role is redirected to its
+Role-Based Login
+own dashboard.
+Shows department information, upload guidelines and the attendance
+Home Page
+format for download.
+Upload attendance sheets with remarks and view uploaded files with
+DGM Module
+their status.
+Review pending sheets of the HOD’s department and approve or reject
+HOD Module
+them.
+HR Module View and download approved sheets and mark them as processed.
+File Validation Multer file filter accepts only Excel files.
+Database queries filtered by department, so a HOD sees only their
+Department Isolation
+department’s files.
+Change Password Allows every user to update their password securely.
+These features work together so that each user sees only the information and actions relevant to their role.
+7
+
+PAGE 18
+2.1.4 Process and Implementation Steps
+The portal was developed using the Waterfall methodology, with each phase completed before the next began:
+1. Requirements Analysis
+○ Held discussions with DGM officers, HODs and HR Personnel to understand the attendance approval
+process.
+○ Documented functional and non-functional requirements in a Software Requirements Specification
+(SRS).
+2. System Design
+○ Designed a three-tier architecture separating the presentation, business logic and data layers.
+○ Designed the database schema (Users, Departments, FilesTable), the API endpoints and the UML
+diagrams.
+3. UI/UX Design and Frontend Development
+○ Designed the complete UI and user flows for the DGM, HOD and HR roles.
+○ Built the screens as React components with Vite and Tailwind CSS, connected through Axios.
+4. Backend Development and Integration
+○ Built the Express.js API with routes for authentication, DGM, HOD and HR operations.
+○ Implemented JWT authentication, bcrypt hashing, role middleware and Multer file handling, and
+connected the API to SQL Server.
+5. Testing, Documentation and Handover
+○ Tested API endpoints and the complete workflow, including security and user acceptance testing with
+the HR team.
+○ Prepared documentation and demonstrated the portal to stakeholders; deployment is pending
+organisational approval.
+(Figure 2.1.4 - Portal development workflow)
+FLOWCHART TD
+A[Start] --> B[Gather requirements from DGM, HOD, HR]
+B --> C[Prepare SRS document]
+C --> D[Design architecture, database and APIs]
+D --> E[Design UI and user flows]
+E --> F[Build React + Tailwind frontend]
+F --> G[Build Express.js API with JWT and Multer]
+G --> H[Integrate with SQL Server]
+H --> I[Test and demonstrate to stakeholders]
+I --> J[End]
+8
+
+PAGE 19
+2.1.5 Project Output and Analysis
+The final output of the project is a working HR Shiftwise Attendance Portal. The main outputs are summarised
+below.
+Output Result
+Login, home, upload, uploaded, approval, approved (HOD and HR) and
+User Interface
+change password screens.
+Express.js endpoints for login, password change, upload, history, approve,
+Backend API
+reject, approved list and download.
+Microsoft SQL Server tables for users, departments and files, with status and
+Database
+timestamps.
+Testing 15 test cases across authentication and the approval workflow; all passed.
+Demonstrated to NTPC stakeholders; deployment pending organisational
+Status
+approval.
+Login and Home Page
+Users log in with their Employee ID and password and are redirected to the dashboard for their role. The home
+page lists the departments, explains the file naming convention (department and month-year) and provides the
+attendance format for download, so that all departments submit sheets in the same structure.
+DGM, HOD and HR Modules
+The DGM uploads an Excel sheet with optional remarks and can view all uploaded files with their status. The
+HOD sees pending sheets of their own department and approves or rejects each one, with rejection requiring
+remarks. HR Personnel see only approved sheets, which they can download and mark as processed.
+Testing
+Six authentication test cases (valid logins for each role, wrong password, unregistered user and expired token)
+and nine workflow test cases (valid and invalid uploads, approval, rejection with and without remarks,
+downloads and cross-role access) were run, and all passed.
+Overall Analysis
+The portal replaces scattered emails with a single system where every user can see the current status of each
+sheet, and rejection remarks are recorded instead of being sent informally. The screens of the portal are included
+on the following pages as the visual record of the final output.
+9
+
+PAGE 20
+(Figure 2.1.5 - Portal Screens)
+Home Page
+Login Page
+Upload Attendance (DGM)
+Uploaded Attendance (DGM)
+Approve Attendance (HOD) Approved Attendance (HOD)
+Change Password
+Approved Attendance (HR)
+10
+
+PAGE 21
+2.2 TASK 2: CORREM ADVISORY – UI/UX INTERNSHIP
+Detail Information
+Correm Advisory India Private Limited (Financial Advisory), Connaught
+Organisation
+Place, New Delhi
+Role UI/UX Developer Intern
+Department Information Technology
+Place of Internship Hybrid
+Duration 2 months, 2 November 2026 – 2 January 2027 (ongoing)
+Correm Advisory India Private Limited is a financial advisory firm based in Connaught Place, New Delhi. The
+internship is in the Information Technology function, where the work focuses on designing and building the
+organisation’s internal applications so that its teams can manage their work through a common set of tools.
+App Suite and Consistent UI
+Created the organisation’s app suite and designed a consistent user interface across all its applications. A shared
+set of layouts, components, colours, typography and spacing was defined in Figma and applied to every app, so
+that users experience the same look and behaviour wherever they work. Common elements such as navigation,
+buttons, forms, tables and status labels were designed once and reused, which keeps new screens consistent and
+reduces design and development effort.
+HRMS Portal
+Created the HRMS portal for the organisation within the shared UI of the app suite. The work covered the
+portal’s screens, navigation and user flows, so that employee-related tasks can be completed in a clear sequence
+and follow the same patterns as the other apps in the suite.
+Kanban Board
+Created a Kanban board for organising and tracking tasks. Work items are shown as cards arranged in columns
+according to their status, giving teams a quick view of what is pending, in progress and completed, and making it
+easier to follow the progress of each task.
+Learning
+This internship is strengthening the understanding of design systems: how a single set of reusable components
+and rules makes several applications easier to build, easier to learn and easier to maintain.
+11
+
+PAGE 22
+2.3 TASK 3: HIDANI TECH – UI/UX INTERNSHIP
+Detail Information
+Organisation Hidani Tech (Servehunt Services Pvt. Ltd.)
+Place of Work Remote
+Role UI/UX Intern (Performance-based PPO)
+Reporting To Mr. Debnath Mahapatra, Head of Technology
+Duration 1 September 2026 – Present
+The internship at Hidani Tech is currently ongoing, with a pre-placement offer (PPO) based on performance.
+The work is carried out remotely under the guidance of Mr. Debnath Mahapatra, Head of Technology, and
+covers two main projects.
+WeApply Jobs Portal
+WeApply Jobs is a job portal. The work on it covers the complete UI, the structure of the portal, the user flows
+and the overall user experience. This involved organising the portal’s content and pages into a clear structure,
+mapping how users move from one step to the next, and designing each screen in Figma so that it supports that
+step clearly.
+A key focus was the onboarding experience. By simplifying the onboarding flow and removing unnecessary
+steps, the redesigned experience reduced onboarding time by about 70%, allowing users to start using the portal
+much faster.
+Hidani Tech Website
+The second project is the main website of Hidani Tech. The work covers the website’s interface and user
+experience, including the layout of its pages, the visual style and the way visitors navigate between sections, so
+that the website presents the company clearly and is easy to use.
+Learning
+This internship has developed practical experience in structuring a product from the ground up, from
+information structure and user flows to the final interface, and in measuring the impact of design decisions on
+how quickly users can complete their tasks.
+12
+
+PAGE 23
+LIMITATIONS AND CHALLENGES
+During the development of the HR Shiftwise Attendance Portal, several practical limitations and challenges
+were relevant.
+Department-Based File Routing
+Each HOD must see only the files of their own department. This required filtering database queries by
+department and making sure the department was always available in the JWT payload.
+Session Handling on the Frontend
+Managing JWT-based sessions in React required a consistent way of attaching the token to every Axios request,
+redirecting to the login page on unauthorised responses and handling token expiry.
+Understanding the Organisational Workflow
+The initial understanding of the approval workflow did not fully match how DGMs, HODs and HR worked in
+practice, so repeated discussions with stakeholders were needed before the requirements could be finalised.
+Duration and Deployment
+The complete UI and full stack had to be delivered within 4 weeks. The portal has been demonstrated and
+submitted, but deployment to the production environment depends on NTPC’s organisational approval.
+OUTCOME
+The training project resulted in a working HR Shiftwise Attendance Portal with role-based dashboards for the
+DGM, HOD and HR Personnel, a secure Express.js API and a Microsoft SQL Server database, all of which
+passed the defined test cases.
+Technical Skill Development
+The project developed practical skills in React, Vite, Tailwind CSS, Node.js, Express.js, Multer and Microsoft
+SQL Server, and in implementing JWT authentication, bcrypt hashing and role-based access control.
+UI/UX Skill Development
+Work at NTPC, Correm Advisory and Hidani Tech developed skills in designing interfaces, planning user flows
+and maintaining consistent design across multiple applications.
+Reporting and Professional Learning
+Working within NTPC’s IT Department gave exposure to requirement documentation, stakeholder
+communication and the Waterfall methodology. Preparing this report improved the ability to document a project
+from its background and objectives to its output and limitations.
+13
+
+PAGE 24
+CONCLUSION
+The internship and industrial training undertaken with NTPC Limited, Simhadri Super Thermal Power Station,
+was a valuable learning experience that helped connect academic knowledge with practical software
+development. The training was carried out in the IT Department over a period of 4 weeks, from 1 June 2026 to 30
+June 2026, and the project completed during this period was the HR Shiftwise Attendance Portal.
+The project involved building the complete UI and full stack of a role-based web application that replaces the
+email-based routing of attendance sheets with a structured approval workflow. The frontend was built using
+React, Vite and Tailwind CSS, while the backend used Node.js, Express.js, Multer, JWT, bcrypt and Microsoft
+SQL Server.
+One of the important learnings from this work was the value of understanding the real workflow before building.
+Discussions with DGMs, HODs and HR Personnel shaped the requirements, and the Waterfall phases of
+requirements, design, implementation and testing kept development organised within the 4-week period.
+The internships at Correm Advisory and Hidani Tech further strengthened skills in UI/UX design. Creating a
+consistent UI across an app suite, designing an HRMS portal and a Kanban board, and working on the WeApply
+Jobs portal and the Hidani Tech website provided experience in design systems, user flows and product
+structure.
+Overall, the training provided a practical foundation in UI/UX & Web Development, and will support further
+learning in web technologies, backend development and product design.
+14
+
+PAGE 25
+REFERENCES
+The following references and training documents were used during the training period and while preparing this
+report.
+Official Documentation Sources
+1. React Documentation – https://react.dev/
+2. Vite Documentation – https://vitejs.dev/
+3. Tailwind CSS Documentation – https://tailwindcss.com/docs
+4. Express.js Documentation – https://expressjs.com/
+5. Multer – https://www.npmjs.com/package/multer
+6. bcrypt – https://www.npmjs.com/package/bcrypt
+7. Introduction to JSON Web Tokens – https://jwt.io/introduction
+8. Microsoft SQL Server Documentation – https://learn.microsoft.com/en-us/sql/sql-server/
+Training and Project Documents
+1. NTPC Internship Certificate, NTPC Regional Learning Institute, Simhadri Super Thermal Power Station,
+Visakhapatnam, dated 30 June 2026.
+2. HR Shift Attendance Portal – Industrial Training Project Report, NTPC Limited, June 2026.
+3. Correm Advisory India Private Limited – Internship Offer Letter (UI/UX Developer), dated 1 November
+2026.
+4. Hidani Tech (Servehunt Services Pvt. Ltd.) Offer Letter – UI/UX Intern, dated 16 September 2026.
+All online documentation is acknowledged for educational and report-preparation purposes. No confidential
+organisational material has been reproduced.
+15

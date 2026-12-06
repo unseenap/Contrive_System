@@ -1,0 +1,615 @@
+WEB DEVELOPMENT INDUSTRIAL TRAINING  
+An industrial training report for the evaluation and partial fulfilment of the 
+requirements for the award of the degree of 
+BACHELOR OF TECHNOLOGY 
+COMPUTER SCIENCE AND ENGINEERING 
+2026 
+ 
+Submitted by 
+ABHISHEK PRAJAPATI - 235UCS006 
+UNDER THE SUPERVISION OF 
+DR. RAKESH KUMAR 
+Internship and Industrial Training at CONTRIVE SYSTEM 
+Company Website Development and Enquiry Automation 
+11 September 2026 to 10 November 2026 
+SCHOOL OF INFORMATION AND COMMUNICATION TECHNOLOGY 
+GAUTAM BUDDHA UNIVERSITY 
+GREATER NOIDA, UTTAR PRADESH, INDIA 
+ 
+
+
+I 
+ 
+SCHOOL OF INFORMATION AND COMMUNICATION TECHNOLOGY 
+GAUTAM BUDDHA UNIVERSITY, GREATER NOIDA 
+CANDIDATE DECLARATION 
+I, Abhishek Prajapati, Roll Number 235UCS006, a student of B.Tech Computer Science and Engineering at 
+Gautam Buddha University, submit this industrial training report on Company Website Development and 
+Enquiry Automation at Contrive System. 
+The report describes the website project I worked on, the development decisions made, the checks carried out 
+and the learning I gained. The internship period recorded in my offer letter and completion certificate is 11 
+September 2026 to 10 November 2026. 
+I have acknowledged the use of documentation, external interface components, icons, generated visual assets 
+and AI-assisted development tools where relevant. I have made an effort to distinguish implemented project 
+features, verified results and future improvements. 
+The attached internship certificate and offer letter are included as supporting records of the training. 
+NAME ROLL NO. SIGNATURE 
+Abhishek Prajapati 235UCS006  
+ 
+Signature of the candidate __________________________ 
+Faculty Guide 
+Dr. Rakesh Kumar 
+Signature of the faculty guide _______________________ 
+Date ____________________     Place ____________________ 
+ 
+
+
+II 
+ACKNOWLEDGEMENT 
+I would like to thank Contrive System for the opportunity to undertake industrial training as a Full Stack Web 
+Development Intern. Working on a company website gave me a practical setting in which to apply the 
+development concepts I had learned during my course. 
+I am grateful to Suraj, Owner of Contrive System, for the training opportunity and for providing the business 
+context for the website project. The requirement to present the company's panel range helped me understand 
+how technical development decisions connect to the needs of a business. 
+I would also like to thank my faculty guide, Dr. Rakesh Kumar, and the Department of Computer Science and 
+Engineering at Gautam Buddha University for their academic support. 
+I appreciate the documentation and open -source resources that helped me work through implementation 
+questions. I used AI-assisted tools for coding and drafting support and reviewed their output against the project 
+requirements. 
+Finally, I thank my family and friends for their encouragement. Preparing this report gave me a chance to look 
+back at the work, recognise what I had learned and identify the areas in which I still need more practice. 
+Abhishek Prajapati 
+ 
+
+III 
+ABSTRACT 
+This report describes my work on the Contrive_System company website as part of my industrial training in 
+Full Stack Web Development. My internship with Contrive System was recorded for 60 days, from 11 
+September 2026 to 10 November 2026. 
+The project focuses on presenting an electrical control panel range through a responsive and maintainable 
+website. The implemented site contains 38 pages, including 27 distinct product detail pages, a searchable 
+product listing, a gallery, a printable catalogue, three articles and contact and quote destinations. 
+The frontend uses HTML, CSS and JavaScript. A Node.js build process combines content, configuration and 
+shared templates to generate the pages and calculate relative paths. The homepage includes a four -slide hero 
+with synchronised text and images, category filters and motion controls. Desktop navigation responds to 
+scrolling, while the phone layout uses a bottom navigation dock. 
+The enquiry form sends five fields to a Formspree endpoint. It provides validation, loading, success and error 
+feedback and guards against duplicate clicks while a request is in progress. A live integration test returned 
+HTTP 200 with an accepted response. Confirmation of notification delivery remains an account-level check. 
+The report explains the project architecture, design iterations, implementation work and verification methods. 
+It also reflects on the use of AI -assisted tools and external components. The main learning was the importance 
+of treating content, navigation, responsive behaviour and maintenance as connected parts of a website. 
+ 
+
+IV 
+COMPLETION LETTER 
+ 
+Internship completion certificate issued by Contrive System on 20 November 2026  
+ 
+
+
+V 
+OFFER LETTER 
+ 
+Internship offer letter issued by Contrive System on 06 September 2026 
+ 
+
+
+VI 
+TABLE OF CONTENTS 
+S.NO HEADING PAGE NO. 
+1 INTRODUCTION 1 
+1.1 ABOUT WEB DEVELOPMENT 1 
+1.2 BACKGROUND 2 
+1.3 OBJECTIVE 3 
+1.4 SCOPE 4 
+2 TASK DESCRIPTION 5 
+2.1 CONTRIVE SYSTEM COMPANY WEBSITE 5 
+2.1.1 SOFTWARE REQUIREMENTS 6 
+2.1.2 TOOLS AND FEATURES 7 
+2.1.3 OBJECTIVE AND SYSTEM DESIGN 8 
+2.1.4 PROCESS AND IMPLEMENTATION 9 
+2.1.5 INTERFACE AND RESPONSIVE BEHAVIOUR 10 
+2.1.6 PRODUCT CONTENT AND SOURCE ORGANISATION 11 
+2.1.7 PROJECT OUTPUT AND ANALYSIS 12 
+2.1.8 WEBSITE SCREENSHOTS 13 
+3 LIMITATIONS AND CHALLENGES 19 
+4 OUTCOME 19 
+5 CONCLUSION 20 
+6 REFERENCES 21 
+
+1 
+INTRODUCTION 
+1.1 About Web Development 
+My industrial training was with Contrive System as a Full Stack Web Development Intern. The company 
+works in the electrical control panel sector, and the main project described in this report is its business website. 
+The internship documents record a duration of 60 days, from 11 September 2026 to 10 November 2026. The 
+work gave me an opportunity to connect the web development concepts I had studied with a practical company 
+requirement. 
+The purpose of the website was to help a visitor understand the product range and take the next step towards an 
+enquiry. A customer looking for a motor control panel may already know the product name, while another 
+visitor may only know the application. I needed to consider both situations when arranging the homepage, 
+product listing, individual product pages and contact options. 
+The project developed into a static website with 38 pages. It includes the homepage, company information, a 
+product listing, 27 product detail pages, a gallery, a printable catalogue, a blog listing, three articles, a contact 
+page and a quote page. The interface uses HTML, CSS and JavaScript, while a Node.js script generates the 
+repeated page structure from source templates and content. 
+The enquiry workflow connects the interface to Formspree. This gave me practical exposure to an external 
+service, form data, HTTP requests and response handling. It also helped me understand that a button which 
+looks complete must have a clear and tested action behind it. 
+This report explains the project decisions, the way the source files were organised, the features implemented 
+and the checks carried out. It also discusses what I learned from changes made during development and the 
+areas that still need further work. 
+ 
+
+2 
+BACKGROUND 
+The website needed to present an electrical panel company's product range clearly. I organised its content 
+around the main information a visitor would need: company details, product categories, a gallery, a catalogue 
+and an enquiry route. This gave the Contrive_System website a clear structure before I worked on the 
+individual layouts. 
+Product names need to be clear, pages need to connect to each other and a visitor should be able to reach the 
+enquiry form without searching through unrelated content. I kept these requirements in mind when deciding 
+what to place in the navigation and on the product pages. 
+I referred to web documentation for HTML structure, CSS layouts, responsive design and JavaScript 
+behaviour. Node.js file-system documentation was relevant to reading templates and writing generated pages. 
+Formspree documentation helped me understand how a standard HTML form and an asynchronous submission 
+could use the same endpoint. 
+For selected interactions, I adapted components from Uiverse. These included the animated outline around 
+desktop navigation, the mobile dock concept and the button animation. The original component styles could 
+not simply be pasted into the project because generic selectors such as button or icon would affect many 
+unrelated elements. I adapted the selectors, colours and dimensions to the website. 
+Tabler Icons supplied a consistent SVG icon style for navigation, arrows, playback controls, the gallery close 
+button and FAQ indicators. This was more coherent than mixing text symbols and different icon styles. Source 
+attribution and the icon licence were retained with the project. 
+The main lesson from this stage was that references are a starting point for decisions. Each borrowed pattern 
+still needed to be checked against the website's content, existing behaviour and mobile layout. 
+ 
+
+3 
+OBJECTIVE 
+My main objective was to make the company website easy to understand and usable on different screen sizes. I 
+worked on presenting the electrical panel range clearly, maintaining consistent navigation and providing an 
+enquiry route that collected the details needed for a project discussion. 
+A second objective was maintainability. Repeating the same header, footer and product structure across many 
+separate files can make a small change surprisingly difficult. I therefore worked towards a source structure in 
+which content, templates, paths and browser interactions could be updated in their own places and then rebuilt 
+consistently. 
+The interaction work included a rotating homepage slider, product filters, a searchable product listing, a gallery 
+viewer, frequently asked questions and animated navigation. These features had to remain understandable with 
+a keyboard and on a phone. I also considered reduced motion so that animation could be limited according to a 
+visitor's device settings. 
+I used the following objectives to guide the implementation: 
+Present the product range 
+Create a clear route from the homepage to product descriptions and enquiry checklists. 
+Support different screen sizes 
+Adapt navigation, grids, spacing and controls for desktop and phone layouts. 
+Connect the enquiry journey 
+Collect the five required fields and give clear feedback while the form is being sent. 
+Reduce repeated maintenance 
+Generate pages from shared content, templates and path configuration. 
+Check behaviour after changes 
+Verify links, menu states, slider controls, search and form response handling. 
+ 
+
+4 
+SCOPE 
+The internship scope also included email automation, cloud deployment and domain configuration. My 
+detailed work in this report centres on the website interface, its build process and the enquiry integration. 
+Deployment preparation involves checking the hosting platform, final domain, HTTPS settings and the form 
+service in the environment where the website will run. 
+The project developed into a static website with 38 pages. It includes the homepage, company information, a 
+product listing, 27 product detail pages, a gallery, a printable catalogue, a blog listing, three articles, a contact 
+page and a quote page. The interface uses HTML, CSS and JavaScript, while a Node.js script generates the 
+repeated page structure from source templates and content. 
+The implementation scope is grouped into the following areas: 
+Area Included work 
+Interface and identity Company logo, consistent colours, SVG icons, responsive layouts and button 
+interactions. 
+Product discovery 27 product detail pages, searchable listing, category filters, catalogue and gallery. 
+Navigation and motion Scroll-aware desktop header, mobile bottom dock and product panel, rotating hero 
+and marquee. 
+Enquiry workflow Homepage, Contact and Get a Quote forms connected to Formspree, including inline 
+feedback. 
+Maintainability Node.js page generation, reusable source modules, organised assets and project 
+README. 
+Verification Generated resource links, menu state, form success/error paths and a live endpoint 
+acceptance check. 
+The report describes the implemented website and the learning from its development. Production hosting 
+settings, confirmed inbox delivery and measured performance benchmarks are separate checks and are not 
+presented as verified outcomes. 
+ 
+
+5 
+TASK DESCRIPTION 
+2.1 Company Website Development at Contrive System 
+My main project was the Contrive_System website, a public -facing information and enquiry platform for 
+electrical control panels. I worked on the interface, repeated page generation, product information and the 
+connection to the form service. 
+Detail Information 
+Organisation Contrive System 
+Role Full Stack Web Development Intern 
+Training period 11 September 2026 to 10 November 2026 
+Duration 60 days 
+Project Company Website Development and Enquiry Automation 
+Academic guide Dr. Rakesh Kumar 
+Implemented architecture Static HTML, CSS and JavaScript with a Node.js build and hosted Formspree 
+integration. 
+I followed an iterative development process. I first listed the main destinations that the company website 
+needed. I then created the shared layout and linked pages before improving the visual design. This approach 
+gave me a working structure that could be refined as requirements became clearer. 
+The first implementation covered the homepage and its navigation destinations. I expanded the product section 
+so that each distinct product destination had a page. The requested navigation labels were retained, while the 
+catalogue represented 27 distinct product pages. 
+The following sections explain the tools, design, implementation steps and observed output of this project. 
+ 
+
+6 
+2.1.1 Software Requirements 
+HTML provides the document structure for the website. I used headings, sections, navigation links, forms and 
+buttons according to their purpose. Product pages contain an application description and enquiry checklist, 
+while the catalogue presents repeated product information in a printable format. The generated output remains 
+normal HTML that can be opened in a browser. 
+CSS controls the layout and visual system. The final design uses a midnight blue, steel grey and electric blue 
+palette. Shared styles cover navigation, forms, typography, product cards and responsive rules. A separate 
+homepage stylesheet handles the full -width hero, product filters, industry marquee and other homepage 
+sections. 
+I used flexible layouts instead of relying on fixed desktop dimensions throughout the page. Product grids 
+reduce their column count at smaller widths. The page containers leave space around the content, and 
+navigation changes according to the available screen width. These choices help prevent text and controls from 
+becoming crowded. 
+The homepage slider uses a background image with a dark overlay and text placed above it. This combination 
+allows the equipment to remain visible while keeping the headline, description and buttons readable. It also 
+avoids treating the photograph and the message as unrelated blocks. 
+The SVG icons inherit the colour of their surrounding controls. Their sizing is controlled through a shared 
+class, and decorative icons are hidden from screen readers. Buttons with only an icon have an accessible label 
+that describes their action. 
+The work helped me understand the difference between adding styles and creating a visual system. A shared 
+colour, spacing or control rule affects several pages, so I had to consider the whole website when changing it. 
+Tool or technology Purpose 
+HTML Semantic page structure, headings, links, forms and catalogue information. 
+CSS Layouts, typography, responsive breakpoints, colour system and animations. 
+JavaScript Slider controls, menu state, product search, gallery and submission feedback. 
+Node.js Read source modules and templates, generate HTML and calculate relative paths. 
+Formspree Receive enquiry submissions through a configured POST endpoint. 
+SVG and Tabler Icons Consistent scalable interface icons. 
+Browser and developer 
+tools 
+Review page layout and inspect navigation, links and request behaviour. 
+ 
+
+7 
+2.1.2 Tools and Features 
+JavaScript handles the parts of the page that respond to a visitor. Event listeners connect controls to actions 
+such as opening the mobile product menu, changing the active slide or filtering the product listing. I used 
+browser APIs for timing, viewport changes and observing whether animated sections were on screen. 
+Node.js is used at build time. It reads the shared HTML template and the content modules, generates the 
+required pages and calculates links relative to each output location. This is useful because the homepage, 
+product pages and blog pages are stored at different folder depths. 
+The source is divided into content, configuration and templates. Browser JavaScript remains in assets/js, and 
+the generated pages are stored in the root and pages folders. This distinction made it easier to understand 
+which files should be edited and which files would be overwritten by the next build. 
+Formspree receives the enquiry form submission. The visible fields remain Name, Phone number, Email, 
+Company or site address, and Project requirements. The email and message field names follow the integration 
+format. The browser sends the form data to the configured endpoint and requests a JSON response for inline 
+feedback. 
+An HTTP response tells the client whether the service accepted the request. It does not, by itself, prove that a 
+notification reached an email inbox. This distinction became important during testing because the endpoint 
+could be checked directly, while inbox delivery required access to the receiving account. 
+The project uses a hosted form service rather than a custom application server or a project database. The 
+internship role was titled Full Stack Web Development Intern, but I describe the architecture of the actual 
+website accurately. Understanding the boundary between the frontend, build process and external service was 
+one of the useful technical outcomes. 
+The core product families include Motor Control Center (MCC), Power Control Centre (PCC), Automatic 
+Power Factor Correction (APFC), Variable Frequency Drive (VFD), Programmable Logic Controller (PLC) 
+and Heating, Ventilation and Air Conditioning (HVAC) panels. 
+ 
+
+8 
+2.1.3 Objective and System Design 
+The website is designed around two main journeys. The first is product discovery, where a visitor moves from 
+the homepage or navigation to the catalogue and an individual product page. The second is an enquiry journey, 
+where the visitor describes the requirement and sends contact details to the company. 
+The build process supports both journeys through shared content. Product names, descriptions and 
+requirements are kept together, so the listing, dropdown and detail pages can use the same definitions. The 
+configuration maps each page and image to its output location. Shared templates assemble the header, footer, 
+cards and forms. 
+The frontend and form service have separate responsibilities. The website presents information, validates the 
+form and displays submission feedback. Formspree accepts the enquiry. This keeps the website architecture 
+relatively small while still providing a functional connection between a visitor and an external submission 
+service. 
+On desktop, the primary navigation remains at the top and responds to scroll direction. On phones, the main 
+shortcuts move to a fixed bottom dock. The Products and More options open modal panels so that the large 
+product range does not have to fit into a short horizontal bar. 
+The diagram below summarises the main build and submission flow, showing how the source becomes the 
+website and how an enquiry reaches the form service. 
+ 
+Figure 1 Website build and enquiry flow 
+ 
+
+
+9 
+2.1.4 Process and Implementation 
+The homepage went through several design changes. I worked with different colour palettes, revised the slider 
+and moved from separate text and image blocks to a full -width photograph with text over it. I also connected 
+slide text changes to image changes and added automatic rotation with manual controls. 
+Feedback influenced the interaction design. A trial button animation was added only to the quote button and 
+then removed when it was rejected. A different animation was later applied more widely after it was selected. 
+This taught me to keep experimental styling scoped so that it could be reviewed and reversed cleanly. 
+After the main features were in place, I reorganised the files. I moved product and blog pages into meaningful 
+folders, grouped images by their purpose and split the large build script into smaller content, configuration and 
+template modules. I then rebuilt the site and checked the links again. 
+I used AI -assisted coding and design tools during the work. I treated their suggestions as material to review, 
+adapt and test against the project. This helped with repeated edits and drafting, but it also made careful 
+checking necessary, especially when a shared change affected many pages. 
+Verification during development 
+For each change, I tried to identify which existing behaviour could be affected. A navigation change could 
+alter keyboard focus or mobile menu state. A folder move could break an image path. A button wrapper could 
+affect a JavaScript selector. Checking these relationships was more useful than treating each file in isolation. 
+During layout work, browser checks covered several desktop and mobile widths. Slider checks included image 
+and text synchronisation, manual selection, pause behaviour and stable height between slides. Some later 
+interface changes were checked through structural and interaction checks. A complete real -device review 
+remains a useful next step. 
+Source checks looked for missing local files, unresolved template placeholders and incorrect links. Generated 
+pages were checked after the build. During the source reorganisation, SHA -256 comparisons confirmed that 
+the 38 generated pages matched the previous output. This gave me evidence that the refactor had preserved the 
+page content. 
+For JavaScript interactions, simulated environments checked specific behaviours such as closing menus, 
+resetting at a breakpoint, filtering products, handling form errors and preventing duplicate submissions. These 
+checks helped catch logic errors without requiring a real customer to exercise the feature. 
+I also kept the output and source responsibilities clear. Changes to page content belong in source modules, and 
+the build regenerates the HTML. This reduced the risk of fixing a generated page manually and losing that 
+change during the next build. 
+The process was not a formal external usability study or a measured performance benchmark. It was a practical 
+development and verification workflow. I learned to describe the result of a check precisely and to avoid 
+treating a successful script run as proof of every aspect of the interface. 
+ 
+
+10 
+2.1.5 Interface and Responsive Behaviour 
+Homepage and visual identity 
+I developed the homepage to introduce the company's services and provide clear routes into the product range. 
+The page includes a hero slider, an industries marquee, featured product cards with category filters, an 
+assembly-process section, article links, planning FAQs and an enquiry form. 
+The final hero places the headline, description and action buttons directly over a full -width equipment 
+photograph. A dark gradient supports text contrast. Four slides cover motor control, power distribution, HVAC 
+control and power factor correction. Each slide changes its message and photograph together. 
+The slider advances every six seconds when rotation is enabled. Visitors can select a slide, move backwards or 
+forwards, or pause rotation. It also pauses while the pointer is over the hero and responds to reduced -motion 
+preferences. I added progress indicators so the control area communicates the available slides. 
+The visual identity includes a generated CS circuit monogram, a matching favicon and a blue colour palette. 
+The logo is reused in the header and footer. Equipment and facility images in the project are illustrative, so 
+they should be replaced or supplemented with verified company photographs as these become available. 
+I used a consistent SVG icon set for navigation, arrows, gallery controls and playback states. Button effects 
+were adapted to the existing theme and scoped to avoid changing unrelated elements. The design work showed 
+me that a component needs more than attractive animation. It must fit the layout, preserve a usable label and 
+work with the existing event handling. 
+The homepage filters group featured panels by power distribution, motor control, and automation and control. 
+They change the visible cards while keeping links to the relevant detail pages. This provides a shorter route 
+into the range than asking every visitor to read the entire dropdown. 
+Navigation and phone layout 
+The desktop header contains the company brand, main destinations, a Products dropdown and a quote action. 
+The outline interaction follows the actual width of the hovered or keyboard -focused menu item. The original 
+component assumed fixed dimensions, so the implementation measures the navigation items instead of using 
+one fixed layout. 
+The header also responds to scroll direction. It moves out of view as a visitor scrolls down and returns when 
+the visitor scrolls up. A movement threshold reduces flicker from small touchpad movements. Open menus 
+and keyboard interaction keep the header available while it is being used. 
+For phone layouts, I implemented a fixed bottom navigation with Home, Products, About, Contact and More. 
+Products opens the product list, while More provides Gallery, Catalogue, Blog and Get a Quote. Icons are 
+accompanied by text labels so that the meaning of a shortcut is visible. 
+The mobile panels use native dialogs. They have a close control, a heading and scrollable content. The page 
+receives bottom spacing so that the dock does not cover the final content, and safe -area spacing accounts for 
+the lower edge of supported phone displays. 
+The responsive work involved more than reducing font sizes. I changed grid columns, container spacing, menu 
+placement and control dimensions. I also added handling for changes between mobile and desktop widths so 
+that an open menu did not remain in an inappropriate state after resizing. 
+This part of the project helped me recognise the difference between appearance and state. A menu may look 
+closed but still expose hidden items to keyboard navigation if its state is not handled properly. I worked on 
+visibility, expanded-state labels, outside-click closing and Escape-key behaviour together. 
+ 
+
+11 
+2.1.6 Product Content and Source Organisation 
+The website contains 27 distinct product pages. These include MCC, PCC, APFC, VFD, PLC, distribution, 
+changeover and other panel families. The requested navigation contains 29 entries because some labels repeat. 
+Each distinct destination remains connected to the corresponding product information. 
+The main product page has a search field. Visitors can enter part of a product name, such as motor, PLC or 
+distribution, to narrow the listing. A result message communicates the number of matches and explains when 
+there are no matches. Clearing the search restores the range. 
+Individual product pages provide an application description and details to include in an enquiry. The quote link 
+carries the selected product identifier, and the form uses it to prefill the project requirements. The catalogue 
+provides a compact view of the range and can be printed or saved as a PDF. 
+The gallery opens larger views of equipment illustrations. The blog contains three introductory articles about 
+panel selection and preparing an enquiry. The FAQ section explains common planning questions, including the 
+information needed before requesting a quote. 
+I also made the source easier to maintain. Content modules hold product data, company copy, articles and slide 
+definitions. Template modules hold page layouts and reusable sections. Configuration modules hold page 
+descriptions and path mappings. Browser scripts and styles remain grouped under assets. 
+The folder structure below is a simplified view of that organisation. It made later changes easier to locate and 
+reduced the amount of repeated editing needed for a shared feature. 
+Contrive_System/ 
+  index.html                 Generated homepage 
+  pages/products/            Product detail pages 
+  pages/blog/                Blog pages 
+  assets/css/                Styles 
+  assets/js/                 Browser interactions 
+  assets/images/             Visual assets 
+  assets/icons/              SVG icons and licence 
+  src/content/               Product and company content 
+  src/config/                Page and path configuration 
+  src/templates/             Shared and page layouts 
+  scripts/build.mjs          Build entry point 
+  README.md                  Project guide 
+Figure 2 Project source and generated output folders 
+ 
+
+12 
+2.1.7 Project Output and Analysis 
+The enquiry forms on the homepage, Contact page and Get a Quote page collect the same five visible fields. I 
+connected them to the supplied Formspree endpoint using a POST request. The form also retains a standard 
+action and method so that native submission remains available when JavaScript is unavailable. 
+With JavaScript enabled, the form shows a sending message and disables the submit control while the request 
+is in progress. It prevents another submission during that period. Success clears the form and displays a 
+confirmation. Service errors or a connection failure leave the entered details available for correction or another 
+attempt. 
+Simulated checks covered success, rejected responses, connection errors, invalid fields and duplicate -click 
+protection. Product prefilling was also checked. These tests were useful because an integration needs to handle 
+the unsuccessful path as carefully as the successful one. 
+A separate live test submitted a clearly labelled integration enquiry to the endpoint. The response was HTTP 
+200 with an ok value of true. This confirmed that the service accepted the test request. Receipt of the 
+notification in the company's email inbox still needs confirmation from the account owner. 
+The verification work also covered generated pages and local resource links. There were 38 generated pages in 
+the project. Checks after folder changes confirmed that page references and image paths resolved. These 
+results demonstrate the implemented scope, while leaving production hosting, email delivery and a complete 
+external device review as separate operational checks. 
+Area Observed result 
+Page generation 38 HTML pages generated from shared source 
+Product range 27 distinct product detail pages and searchable listing 
+Navigation Menu, breakpoint and scroll-state logic checks passed 
+Form responses Success, errors and duplicate-click logic checked 
+Live Formspree test HTTP 200 with ok true returned by the endpoint 
+Email notification Inbox receipt requires account-owner confirmation 
+ 
+
+13 
+2.1.8 Website Screenshots 
+The following pages show the implemented website, captured from www.contrivesystem.com on 27 
+November 2026. 
+ 
+Figure 3 Desktop homepage and hero slider 
+ 
+Figure 4 About Us page 
+ 
+
+
+14 
+Website Screenshots Continued 
+ 
+Figure 5 Product listing and search 
+ 
+Figure 6 Motor Control Center product page 
+ 
+
+
+15 
+Website Screenshots Continued 
+ 
+Figure 7 Equipment gallery 
+ 
+Figure 8 Printable product catalogue 
+ 
+
+
+16 
+Website Screenshots Continued 
+ 
+Figure 9 Blog and planning articles 
+ 
+Figure 10 Contact Us page 
+ 
+
+
+17 
+Website Screenshots Continued 
+ 
+Figure 11 Get a Quote enquiry form 
+ 
+
+
+18 
+Website Screenshots Continued 
+The mobile layout uses a bottom navigation dock and a scrollable product menu. 
+ 
+Figure 12 Mobile homepage and bottom navigation 
+ 
+Figure 13 Mobile product navigation panel 
+ 
+
+
+19 
+LIMITATIONS AND CHALLENGES 
+Managing changes across many pages 
+One practical difficulty was reorganising the files after the site had already grown. Moving a product page into 
+a subfolder changes the relative location of its images, styles and links. I addressed this through a central path 
+configuration and generation step, then checked the rebuilt output. The experience made the value of planning 
+a source structure much clearer to me. 
+Refining the interface through feedback 
+Another useful lesson came from the design iterations. A slider with a separate photograph and text did not 
+match the final requirement, and a trial button effect was rejected. I learned to keep these changes limited in 
+scope, listen to the requested behaviour and refine the result without letting the experiment spread through 
+unrelated parts of the site. 
+Checking service and browser behaviour 
+The endpoint accepted the live test request, but inbox delivery still requires confirmation by the receiving 
+account owner. Some later changes were checked structurally and through interaction logic; a complete review 
+on real devices remains useful. 
+Keeping company content accurate 
+Illustrative equipment images should be supplemented with approved company photographs and 
+specifications. Hosting, domain settings and measured performance need to be checked in their final 
+environment. 
+OUTCOME 
+This project helped me move from thinking about individual pages to thinking about a complete website. At 
+the start, the visible layout seemed to be the main task. As the work continued, I found that navigation state, 
+repeated content, file paths, form feedback and mobile behaviour required just as much attention. 
+The enquiry integration gave me a more concrete understanding of API communication. I could see how form 
+fields become a request, how the response controls the message shown to the user and why an accepted request 
+is different from confirmed email delivery. 
+I also became more careful about checking AI -assisted work. Suggestions and generated assets helped me 
+make progress, but they still needed to be reviewed in the context of the website. A working result depended 
+on understanding what had changed and verifying it. 
+Overall, the training strengthened my confidence in frontend development, reusable page generation, 
+responsive interfaces and service integration. It also showed me several areas where I need to keep improving, 
+especially production monitoring, real-device testing and the preparation of accurate technical content. 
+ 
+
+20 
+CONCLUSION 
+The Contrive_System project resulted in a responsive company website with a structured product range and a 
+connected enquiry workflow. It brought together interface design, reusable page generation, browser 
+interactions and an external form service in one practical application. 
+The main lesson for me was that the visible page is only one part of a useful website. Clear content, consistent 
+navigation, maintained file paths and understandable feedback all contribute to the visitor experience. The 
+development work also gave me more confidence in reviewing changes and checking their effects across 
+multiple pages. 
+Future improvements 
+The next content priority is to add verified company information. Actual product photographs, approved 
+specifications, genuine project examples and current contact details would make the website more useful to a 
+buyer. Certifications and customer statements should be added only when the company supplies the supporting 
+information. 
+The product structure would benefit from an editorial and search review. Some pages have closely related 
+names, such as MCC Panel and Motor Control Center. Their purpose should be assessed so that each page has 
+a distinct role, or related pages can be consolidated with appropriate redirects. 
+The technical SEO work includes a sitemap, canonical URLs, accurate structured data and Search Console 
+setup for the final domain. Page titles and descriptions already exist, but this is only part of search readiness. 
+The website also needs useful, specific content and consistent business information. 
+Deployment should be checked against the selected hosting platform. The final domain, HTTPS configuration, 
+redirects, error pages and service restrictions need to be verified in that environment. These checks are 
+necessary before the website is handed over for regular business use. 
+Further enquiry work could include confirming email notifications with the receiving account and monitoring 
+failed or unexpected submissions. Any additional automation should follow the company's actual 
+communication process and data-handling requirements. 
+I would also continue reviewing the site on real phones and browsers, with keyboard navigation and reduced 
+motion enabled. Measured performance checks would help identify image or loading improvements. These are 
+practical next steps that build on the current website and make its behaviour easier to maintain after handover. 
+ 
+
+21 
+REFERENCES 
+The following training records and technical resources support the project and this report. 
+1. Contrive System. Internship Offer Letter. Reference CS/HR/INT/2026/001. Issued 06 September 2026. 
+2. Contrive System. Certificate of Internship for Abhishek Prajapati. Issued 20 November 2026. 
+3. Contrive_System project repository. Content modules, templates, browser scripts, styles and README. 
+4. MDN Web Docs. Structuring content with HTML. 
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content 
+5. MDN Web Docs. Responsive web design. 
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design 
+6. Node.js documentation. File system. 
+https://nodejs.org/api/fs.html 
+7. Formspree documentation. Submit forms with JavaScript AJAX. 
+https://help.formspree.io/articles/building-your-form/submit-forms-with-javascript-ajax/ 
+8. Tabler Icons. SVG icon collection and MIT licence. 
+https://github.com/tabler/tabler-icons 
+9. Uiverse. Interface components adapted for navigation and buttons. Contributors include SelfMadeSystem, 
+eslam-hany and doniaskima. 
+https://uiverse.io/ 

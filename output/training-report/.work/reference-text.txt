@@ -1,0 +1,446 @@
+P0 [Heading 1]  INTERNSHIP  INDUSTRIAL TRAINING
+P1 [Normal] A Minor Project report Submitted for the Evaluation and Partial Fulfillment of the Requirement for the degree of 
+P2 [Heading 2] B. Tech CSE WITH A SPECIALIZATION IN DATA SCIENCE 
+P15 [Normal]                                             DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING,   
+P16 [Normal] UNIVERSITY OF INFORMATION AND COMMUNICATION TECHNOLOGY, 
+P17 [Normal] GAUTAM BUDDHA UNIVERSITY, GREATER NOIDA – 201312,  
+P18 [Normal] GAUTAM BUDDH  NAGAR, UTTAR PRADESH, INDIA  
+P20 [Heading 1] CANDIDATE’S DECLARATION  
+P21 [Normal] I hereby certify that the work embodied in this dissertation report entitled "Fake News Detection Using Machine Learning, Deep Learning" in partial fulfilment of the requirements for the award of the B.Tech. (Computer Science) with a specialization in Data Science to the Department of Computer Science and Engineering, University School of Information and Communication Technology, Gautam Buddha University, Greater Noida This is an authentic record of my own work carried out under the supervision of Ms.Sangeeta, Faculty Associate (Department of Computer Science) School of ICT. The matter presented in this report has not been submitted in any other University / Institute for the award of any other degree or diploma. Responsibility for any plagiarism related issue stands solely with the student.  
+P23 [Normal] NAME                                                                                 ROLL NO                                                           SIGNATURE  Shreya kasana                                                              225/UCD/013                                                .................. 
+P24 [Normal] This is to certify that the above statement made by the candidate is correct to the best of my knowledge and belief. However, responsibility for any plagiarism related issue solely stands with the students.  
+P25 [Normal] Date...............................  
+P26 [Normal] Place: School of Information and Communication Technology  
+P27 [Normal] University/Institute: Gautam Buddha University, Greater Noida  
+P29 [Normal] SCHOOL OF INFORMATION AND COMMUNICATION TECHNOLOGY GAUTAM BUDDHA UNIVERSITY, GREATER NOIDA-201312, U.P. (INDIA)
+P32 [Normal] CERTIFICATE  
+P33 [Normal] This is to certify that Work done entitled “INDUSTRIAL TRAINING" by "Shreya kasana" “Roll Number 225/UCD/013 in B. tech Final year CSE with a Specialization in "DATA SCIENCE" has been carried out in my supervision and Co-Supervisor.  
+P34 [Normal] The Project embodies result of original work and studies carried out by students themselves and the contents of this Work is not from the basis of the award of any other degree of the candidate or to anybody else. Responsibility for any plagiarism related issue stands solely with the student.  
+P36 [Normal] .....................................  
+P37 [Heading 3] (Ms. Sangeeta)  
+P38 [Normal] Faculty Associate
+P39 [Normal] Department of Computer Science and Engineering,  
+P40 [Normal] School of Information and Communication Technology,  
+P41 [Normal] Gautam Buddha University, Greater Noida, (UP)  
+P47 [Heading 1] ACKNOWLEDGEMENT
+P48 [Normal] We have taken efforts in this project. However, it would not have been possible without the kind support and help of many individuals and organizations. I would like to extend my sincere thanks to all of them.   
+P49 [Normal] We are highly indebted to Ms.Sangeeta  for their guidance and constant supervision as well as for providing necessary information regarding the project & also for their support in completing the project.   
+P50 [Normal] We would like to thank Dean of ICT Prof. Arpit Bhardwaj, and HOD of CSE, Dr. Arun Solanki whose work helped us  to complete our  project. We would like to express my gratitude towards my friends & family member for their kind co-operation and encouragement which help me in completion of this project.  
+P60 [Heading 1] ABSTRACT  
+P61 [Normal] This internship report presents the design and development of three Python-based projects aimed at solving real-world analytical, computational, and natural language processing problems. The work integrates concepts from data analysis, numerical computation, and web-based sentiment classification to develop functional and user-friendly applications.
+P62 [Normal] The first project focuses on CSV Data Analysis, where Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn are utilized to clean, process, and visualize structured datasets. Through descriptive statistics, correlation analysis, and graphical representations, meaningful insights were extracted to understand patterns and relationships within the data.
+P63 [Normal] The second project, Matrix Operations Tool, emphasizes numerical computation using the NumPy library. This tool automates essential matrix operations including addition, subtraction, multiplication, transpose, and determinant calculation. The project demonstrates the efficiency of vectorized operations and highlights Python’s capability in solving mathematical problems with accuracy and speed.
+P64 [Normal] The third project involves the development of a Flask-based Sentiment Analysis Web Application, which integrates Natural Language Processing (NLP) using the TextBlob library. The application accepts user text input and classifies it into positive, negative, or neutral sentiment while also computing polarity and subjectivity scores. The project showcases how lightweight NLP models can be deployed through web frameworks to achieve real-time sentiment classification.
+P65 [Normal] Together, these projects reflect a comprehensive application of Python programming, data science techniques, numerical computation methods, and web development principles. The internship strengthened practical skills and enhanced the understanding of how computational tools can be developed and applied to address domain-specific challenges. The results achieved validate the effectiveness and reliability of the implemented systems.
+P79 [Heading 1] LIST OF ABBREVIATIONS  
+P82 [Normal]                               CSV                                      Comma separated values
+P84 [Normal]                               EDA                                      Explorartory data analysis
+P86 [Normal]                              pandas                                  Python data analysis library
+P88 [Normal]                              UI                                           User interface  
+P89 [Normal]                              Numpy                                  Numerical python
+P91 [Normal]                               HTML                                   Hyper text markup language 
+P93 [Normal]                              CSS                                       Cascading style sheets
+P114 [Heading 1] LIST OF FIGURES  
+P116 [Normal] Figure No.                                                                     Figure Description                                                                Page 
+P117 [Normal] No.  
+P118 [Normal] Fig. 3.1                                                                       csv analysis chart      .........................................................4  
+P119 [Normal] Fig. 3.2                                                                       csv analysis heatmap    ………………………………………………….5  
+P120 [Normal] Fig. 3.3                                                                       csv analysis scatter plot   ………...........................................6  
+P121 [Normal] Fig. 3.4                                                                        matrix tool project UI  ....................................................22  
+P122 [Normal] Fig. 3.5                                                                       Flask sentiment ananlysis UI  …………...............................23  
+P146 [Normal]                                                                TABLE OF CONTENTS  
+P147 [Normal]             CANDIDATE S DECLARATION...........................................................................................................II 
+P148 [Normal]             CERTIFICATE……………………………………………………………………………………………………………………………….III                              
+P149 [Normal]             AKNOWLEDGEMENT.......................................................................................................................IV 
+P150 [Normal]             ABSTRACT.........................................................................................................................................V  
+P151 [Normal]             LIST OF ABBREVIATION....................................................................................................................VI  
+P152 [Normal]             LIST OF FIGURES.............................................................................................................................VII  
+P155 [Normal]   TITLE                                                                                                                                                                    PAGE NO.  
+P156 [Normal]    Chapter 1 INTRODUCTION..................................................................................................................1  
+P157 [Normal]                                                   1.1   Overview...........................................................................................2  
+P158 [Normal]                                                   1.2   Project Objective………......................................................................3  
+P159 [Normal]                                                   1.3   Significance of the Project................................................................3  
+P160 [Normal]                                                   1.4   Motivation........................................................................................3-4                                                    1.5   Project Organization.........................................................................4-5    
+P161 [Normal]    Chapter 2 LITERATURE  SURVEY...........................................................................................................6    
+P162 [Normal]                                                   2.1   Introduction.......................................................................................6  
+P163 [Normal]                                                   2.2   Literature Review...............................................................................6-7                                                    
+P165 [Normal]   Chapter 3 TECHNICAL BACKGROUND..................................................................................................10  
+P167 [Normal]                                                 3.1   Introduction.......................................................................................10  
+P168 [Normal]                                                 3.2  python programming language...................................................................10-11  
+P169 [Normal]                                                 3.3  pandas library..............................................................11-12  
+P170 [Normal]                                                 3.4   numpy........................................................12   
+P171 [Normal] Chapter 4 METHODOLOGY...............................................................................................................20  
+P172 [Normal]                                                4.1   Introduction...................................................................................20                                                     4.2   Methodology Used........................................................................20  
+P173 [Normal]                                                4.3   Implementation Tools....................................................................20  
+P174 [Normal]                                                            4.3.1   Python.............................................................................20  
+P175 [Normal]                                                           4.3.2   Jupyter Notebook.............................................................21  
+P176 [Normal]                                                           4.3.3   Anaconda IDE...................................................................21  
+P177 [Normal]                                                           4.3.4   Software Requirrement....................................................21    
+P178 [Normal]                                                 4.4   Library Used.................................................................................21  
+P179 [Normal]                                                4.5    Reference.....................................................................................22   
+P180 [Normal] Chapter 5 PROPOSED WORK………………………………………………..........……………………………………………23 
+P181 [Normal]                                         5.1 Introduction.........................................................................................23 
+P182 [Normal]                                         5.2 Proposed Model and Work Flow..........................................................23 
+P183 [Normal] Chapter 6 IMPLEMENTATION AND RESULT....................................................................................29 
+P184 [Normal]                                                               6.1 Implementation Result....................................................29 
+P185 [Normal]                                                               6.2 Performance Analysis......................................................29 
+P186 [Normal] Chapter 7 CONCLUSION AND FUTURE WORK...............................................................................36 
+P187 [Normal]                                                                     7.1 Conclusion..................................................................36 
+P188 [Normal]                                                                     7.2 Future Work...............................................................36-37 
+P189 [Normal]                     REFERENCES................................................................................................................38   
+P192 [Heading 1] INTRODUCTION
+P193 [Heading 1] Chapter - 1    
+P194 [Heading 2] 1.1 Overview  
+P196 [Normal] During my internship, I worked on three Python-based projects that enhanced my skills in data analysis, numerical computation, and web development. These projects strengthened my understanding of Python libraries, algorithmic logic, and practical problem-solving.
+P197 [Normal] The first project, CSV Data Analysis Using Python, focused on exploratory data analysis using Pandas, NumPy, Matplotlib, and Seaborn. I learned to clean datasets, compute summary statistics, analyze correlations, and create visualizations such as bar charts and heatmaps.
+P198 [Normal] The second project, Matrix Operations Tool using NumPy, involved building a tool that performs matrix addition, subtraction, multiplication, transpose, and determinant calculation. This project deepened my understanding of linear algebra concepts and efficient numerical computation.
+P199 [Normal] The third project, Flask-based Sentiment Analysis Web Application, used Flask and TextBlob to classify text into positive, negative, or neutral sentiment. I gained experience in backend development, API handling, and integrating NLP functionalities into a working web interface.
+P200 [Normal] Overall, these projects strengthened my Python development capabilities, improved my problem-solving skills, and helped me apply theoretical knowledge to meaningful, real-world applications.
+P201 [Normal] .
+P203 [Heading 2] 1.2 Problem Statement  
+P204 [Normal] 1.2 Problem Identification (Shortened)
+P205 [Normal] During the internship, three key problems were identified that commonly affect data-driven systems and computational workflows.
+P206 [Normal] Dataset Interpretation Challenges:
+CSV files often contain unprocessed data that is difficult to analyze manually. Without proper tools, extracting insights, identifying trends, and understanding variable relationships becomes slow and error-prone.
+P207 [Normal] Manual Matrix Computation Issues:
+Matrix operations such as addition, multiplication, transpose, and determinant are essential in many fields but are inefficient and inaccurate when performed manually. A fast, reliable computational tool is needed.
+P208 [Normal] Difficulty in Determining Sentiment from Text:
+Manually judging whether text is positive, negative, or neutral is subjective and inconsistent. An automated sentiment analysis system is required for quick and accurate classification.
+P209 [Normal] Overall, there is a need for automated Python-based solutions that can analyze CSV data, perform complex matrix operations, and classify text sentiment through an interactive web interface. The internship focused on developing these three applications to address these practical challenges effectively.
+P211 [Heading 3] 1.3 Project Objectives  
+P212 [Normal] The main objective of this internship is to design and develop three Python-based applications that address real-world computational and analytical problems using data analysis, numerical computation, and natural language processing techniques. Each project focuses on improving automation, accuracy, and efficiency in a specific domain. The detailed objectives are as follows:
+P213 [Normal] 1. Objectives of the CSV Data Analysis Project
+P214 [Normal] To load and analyze CSV datasets using Python libraries such as Pandas, NumPy, Seaborn, and Matplotlib.
+P215 [Normal] To perform essential data preprocessing steps, including handling missing values, descriptive statistics, and feature correlation analysis.
+P216 [Normal] To create meaningful visualizations such as bar charts, heatmaps, and scatter plots to identify trends and patterns in the data.
+P217 [Normal] To generate clear insights and observations that help interpret the dataset effectively.
+P218 [Normal] 2. Objectives of the Matrix Operations Tool
+P219 [Normal] To develop an interactive Python-based computational tool capable of performing matrix operations.
+P220 [Normal] To implement essential linear algebra functionalities such as matrix addition, subtraction, multiplication, transpose, and determinant.
+P221 [Normal] To utilize the NumPy library for efficient numerical computations and optimized performance.
+P222 [Normal] To create a user-friendly structure or interface that clearly displays the results of each matrix operation.
+P223 [Normal] 3. Objectives of the Flask Sentiment Analysis Web Application
+P224 [Normal] To build a lightweight web application using Python Flask for real-time sentiment classification.
+P225 [Normal] To integrate TextBlob for Natural Language Processing (NLP) to classify text as positive, negative, or neutral.
+P226 [Normal] To compute and display polarity and subjectivity scores to give users deeper insight into the emotional tone of the text.
+P227 [Normal] To design an interactive user interface that allows users to input text and receive instant sentiment predictions.
+P230 [Heading 3] 1.4 Motivation
+P231 [Heading 3] The motivation for developing these three internship projects comes from the growing need for efficient, accurate, and user-friendly computational tools in today’s data-driven environment. As organizations generate large amounts of information, there is a demand for solutions that simplify analysis, automate workflows, and support better decision-making.
+P232 [Heading 3] The CSV Data Analysis project was inspired by the difficulty of manually interpreting large datasets, highlighting the need for automated tools that extract insights and visualize trends quickly.
+P233 [Heading 3] The Matrix Operations Tool was motivated by the challenges of performing linear algebra calculations by hand, especially in fields like data science and engineering where accuracy and speed are essential.
+P234 [Heading 3] The Flask Sentiment Analysis project was driven by the increasing importance of understanding user emotions in digital communication, making automated sentiment detection both useful and necessary.
+P235 [Heading 3] Overall, these projects were motivated by the desire to apply Python to real-world problems, improve problem-solving skills, and bridge the gap between theoretical learning and practical application.
+P237 [Heading 3] 1.5 Project Organization  
+P238 [Normal]  A brief overview of every one of the parts is given here in this segment. This Project contains seven chapters and their references. A brief introduction to those chapters is given below:  
+P239 [Heading 3] Chapter 1: Introduction  
+P240 [Normal] This chapter contains the basic idea on which the whole work is done. Also, the basic flow of the work is also discussed in this chapter along with their problem identification and the research objectives are also framed.  
+P241 [Heading 3] Chapter 2: Literature Survey  
+P242 [Normal] This chapter focuses on the analyses of the previous work so that the proposed work is done in a better and improved way. This chapter contains all the previous findings and the work which is done on the security improvement measures  
+P243 [Heading 3] Chapter 2: Technical Background  
+P244 [Normal] This chapter includes all the theory, basics, fundamentals, background performance parameter definitions, types of machine learning, all ML. techniques in details using in this study.  
+P245 [Heading 3] Chapter 4: Methodology  
+P246 [Normal] This section explains the flow of the entire proposed work. This chapter contains the flow diagrams for the better explanation. So, basically this chapter contains the structure of the proposed work in the flow diagram representation.  
+P247 [Heading 3] Chapter 5: Proposed Work  
+P248 [Normal] This section contains all the whole work from scenario or ideation building to the development of the proposed work. Here are all the steps involved which help in achieving the objectives. All the work is explained here properly.  
+P249 [Heading 3] Chapter 6: Implementation and Result Analysis  
+P250 [Normal] This section contains all the implementation of the proposed work. It also contains the results from the implementation. In this chapter each step and result is explained properly.  
+P251 [Heading 3] Chapter 7: Conclusion and Future Scope  
+P252 [Normal] This section provides all the conclusion, advantages, and the limitations of the proposed work. Some future scope of work is also provided here  
+P256 [Normal]                                                                 Chapter – 2
+P257 [Heading 1] LITERATURE SURVEY  
+P259 [Normal] 2.1 INTRODUCTION 
+P260 [Normal] The growth of digital data and intelligent systems has increased the need for effective tools in data analysis, numerical computation, and sentiment classification. The three internship projects—CSV Data Analysis, Matrix Operations Tool, and Flask Sentiment Analysis—align with current research trends in these domains. This literature survey summarizes the existing work and commonly used technologies relevant to each project.
+P262 [Normal] 2.2 CSV Data Analysis Using Python (Shortened)
+P263 [Normal] Data analysis is essential for interpreting structured datasets such as CSV files. Research highlights Python as a leading tool due to libraries like:
+P264 [Normal] Pandas for data manipulation and statistics,
+P265 [Normal] NumPy for numerical computing,
+P266 [Normal] Matplotlib and Seaborn for effective visualizations.
+P267 [Normal] Studies emphasize the importance of exploratory data analysis (EDA), correlation analysis, and visualization techniques like heatmaps and bar charts.
+Summary: Literature supports automated, Python-based analysis workflows, forming the foundation of this project.
+P269 [Normal] 2.3 Matrix Computation and Numerical Tools (Shortened)
+P270 [Normal] Matrix operations are fundamental in engineering, machine learning, and scientific computing.
+Research shows:
+P271 [Normal] NumPy provides optimized functions for matrix operations,
+P272 [Normal] CAS systems automate symbolic and numerical calculations,
+P273 [Normal] Vectorized computation significantly improves performance.
+P274 [Normal] Summary: Literature supports the need for fast and interactive matrix tools, justifying the Matrix Operations project.
+P276 [Normal] 2.4 Sentiment Analysis and NLP Applications (Shortened)
+P277 [Normal] Sentiment analysis is widely used in business, social media, and feedback systems.
+Existing studies highlight:
+P278 [Normal] TextBlob for polarity and subjectivity scoring,
+P279 [Normal] Traditional ML models (Naive Bayes, SVM) for text classification,
+P280 [Normal] Deep learning models (LSTM, GRU, Transformers) for advanced sentiment prediction,
+P281 [Normal] Flask for deploying lightweight NLP-based applications.
+P282 [Normal] Summary: Research validates the creation of a simple, Flask-based sentiment analysis app for real-time text evaluation.
+P290 [Normal] CHAPTER – 3  
+P291 [Heading 1] TECHNICAL BACKGROUND  
+P292 [Normal] This chapter provides an overview of the core concepts, tools, and technologies used to develop the three internship projects: CSV Data Analysis, Matrix Operations Tool, and Flask Sentiment Analysis Application.
+P294 [Normal]  3.1 Introduction 
+P295 [Normal] The technical background focuses on three major areas:
+P296 [Normal] Data analysis and visualization
+P297 [Normal] Numerical computation and linear algebra
+P298 [Normal] Natural Language Processing and web development
+P299 [Normal] All three projects rely on Python and key libraries such as Pandas, NumPy, Matplotlib, Seaborn, Flask, and TextBlob.
+P301 [Normal]  3.2 Python Programming Language
+P302 [Normal] Python is a widely used programming language known for readability, rich libraries, and strong community support. Its extensive ecosystem—Pandas, NumPy, Flask, TextBlob—makes it ideal for data analysis, numerical computing, and backend development.
+P304 [Normal]  3.3 Pandas Library 
+P305 [Normal] Pandas is used for loading, cleaning, and analyzing CSV data.
+Key features:
+P306 [Normal] Reading CSV files
+P307 [Normal] Handling missing values
+P308 [Normal] Descriptive statistics
+P309 [Normal] Group-wise analysis
+P310 [Normal] Preparing data for visualization
+P312 [Normal]  3.4 NumPy Library
+P313 [Normal] NumPy supports fast numerical calculations using multi-dimensional arrays.
+Used for:
+P314 [Normal] Creating matrices
+P315 [Normal] Addition, subtraction, multiplication
+P316 [Normal] Transpose and determinant
+P317 [Normal] Efficient vectorized operations
+P319 [Normal] ⭐ 3.5 Matplotlib & Seaborn
+P320 [Normal] These libraries are used for data visualization.
+P321 [Normal] Matplotlib: bar charts, line plots, scatter plots
+P322 [Normal] Seaborn: heatmaps, distribution plots, regression plots
+P323 [Normal] They help visualize trends and correlations in the CSV dataset.
+P325 [Normal] ⭐ 3.6 Flask Framework 
+P326 [Normal] Flask is a lightweight web framework used to build the sentiment analysis application.
+It handles:
+P327 [Normal] Routing
+P328 [Normal] Form submission
+P329 [Normal] Integration with backend NLP logic
+P331 [Normal] ⭐ 3.7 NLP & TextBlob 
+P332 [Normal] TextBlob provides simple APIs for:
+P333 [Normal] Sentiment analysis
+P334 [Normal] Polarity & subjectivity scoring
+P335 [Normal] Tokenization and POS tagging
+P336 [Normal] Used to classify text as positive, negative, or neutral.
+P338 [Normal] ⭐ 3.8 Linear Algebra Concepts
+P339 [Normal] The matrix tool uses linear algebra operations such as:
+P340 [Normal] Addition & subtraction
+P341 [Normal] Multiplication
+P342 [Normal] Determinant
+P343 [Normal] Transpose
+P344 [Normal] These concepts form the basis of the Matrix Operations Tool.
+P346 [Normal] ⭐ 3.9 Exploratory Data Analysis (Shortened)
+P347 [Normal] EDA helps understand the CSV dataset through:
+P348 [Normal] Data cleaning
+P349 [Normal] Statistical summaries
+P350 [Normal] Correlation analysis
+P351 [Normal] Group-wise comparison
+P352 [Normal] Visualization
+P362 [Normal]                                                                            CHAPTER– 4 
+P363 [Normal]                                                                           METHODOLOGY  
+P365 [Normal] 4.1 Introduction 
+P366 [Normal] The methodology for this internship involves identifying the problem, selecting suitable Python tools, preprocessing data, designing system workflows, implementing functionality, and validating the results. Each project follows a clear and systematic development approach.
+P368 [Normal] 4.2 Overall Methodology 
+P369 [Normal] All three projects follow a common framework:
+P370 [Normal] Requirement Analysis – Define goals, inputs, outputs, and required libraries.
+P371 [Normal] System Design – Plan data flow, user interaction, and project structure.
+P372 [Normal] Implementation – Write Python scripts, build analysis workflows, implement NumPy logic, and develop Flask routes.
+P373 [Normal] Testing & Validation – Verify outputs, test numerical and sentiment results, and validate graphs.
+P374 [Normal] Documentation – Record results, add visuals, and prepare the final report.
+P376 [Normal] 4.3 Methodology for CSV Data Analysis (Shortened)
+P377 [Normal] Data Loading – Import CSV using Pandas.
+P378 [Normal] Data Cleaning – Handle missing values and correct inconsistencies.
+P379 [Normal] EDA – Generate summary statistics and correlation matrix.
+P380 [Normal] Visualization – Create bar charts, heatmaps, and trend lines.
+P381 [Normal] Insights – Identify patterns and interpret relationships.
+P383 [Normal] 4.4 Methodology for Matrix Operations Tool (Shortened)
+P384 [Normal] Input Setup – Create matrices using NumPy and validate dimensions.
+P385 [Normal] Operations – Perform addition, subtraction, multiplication, transpose, and determinant.
+P386 [Normal] Computation – Use NumPy functions for fast vectorized operations.
+P387 [Normal] Output – Display results clearly and handle errors.
+P389 [Normal] 4.5 Methodology for Flask Sentiment Analysis App (Shortened)
+P390 [Normal] Environment Setup – Install Flask, TextBlob, and create project files.
+P391 [Normal] Text Preprocessing – Clean and process user input.
+P392 [Normal] Sentiment Classification – Use TextBlob to calculate polarity and subjectivity.
+P393 [Normal] Routing – Build Flask routes for input and result display.
+P394 [Normal] UI Output – Show sentiment result and scores on a simple web interface.
+P405 [Normal]                                                                   Chapter – 5
+P406 [Heading 1]                                                      PROPOSED WORK
+P407 [Normal] 5.1 Introduction 
+P408 [Normal] The proposed work focuses on building three simple, efficient, and user-friendly Python applications for data analysis, numerical computation, and sentiment classification. Each project applies theoretical concepts to practical implementation using Python libraries.
+P410 [Normal] 5.2 Proposed Work – CSV Data Analysis 
+P411 [Normal] This project aims to create an automated tool that loads CSV data, cleans it, analyzes it, and visualizes key insights.
+P412 [Normal] Workflow:
+P413 [Normal] Load dataset using Pandas
+P414 [Normal] Clean data (fix types, remove duplicates, handle missing values)
+P415 [Normal] Compute statistics and group-wise summaries
+P416 [Normal] Generate correlation matrix
+P417 [Normal] Visualize trends using heatmaps, bar charts, and regression plots
+P418 [Normal] Summarize insights
+P419 [Normal] Expected Output:
+P420 [Normal] Clean dataset
+P421 [Normal] Visual graphs
+P422 [Normal] Clear analytical observations
+P424 [Normal] 5.3 Proposed Work – Matrix Operations Tool 
+P425 [Normal] The goal is to develop a Python tool that performs essential matrix operations using NumPy.
+P426 [Normal] Workflow:
+P427 [Normal] Accept or define input matrices
+P428 [Normal] Perform addition, subtraction, multiplication, transpose, determinant
+P429 [Normal] Use vectorized NumPy operations for speed
+P430 [Normal] Validate inputs and handle errors
+P431 [Normal] Display readable results
+P432 [Normal] Expected Output:
+P433 [Normal] Fast and accurate matrix operations
+P434 [Normal] Easy-to-read results
+P436 [Normal] 5.4 Proposed Work – Flask Sentiment Analysis App 
+P437 [Normal] This project proposes a web app that classifies text sentiment in real time.
+P438 [Normal] Workflow:
+P439 [Normal] Build backend with Flask
+P440 [Normal] Use TextBlob for polarity and subjectivity analysis
+P441 [Normal] Create simple UI for text input
+P442 [Normal] Send text via POST request and display results
+P443 [Normal] Test with sample inputs
+P444 [Normal] Expected Output:
+P445 [Normal] Working web interface
+P446 [Normal] Real-time sentiment results
+P447 [Normal] Polarity & subjectivity scores
+P449 [Normal] 5.5 Overall Architecture
+P450 [Normal] All three projects follow a similar design:
+P451 [Normal] Input collection
+P452 [Normal] Data preprocessing
+P453 [Normal] Core computation
+P454 [Normal] Output display
+P455 [Normal] This ensures consistency across the internship projects and highlights structured Python development.
+P471 [Normal] Chapter – 6 
+P472 [Heading 1] IMPLEMENTATION AND RESULT 
+P473 [Normal] 6.1 Implementation of Project 1 — CSV Data Analysis
+P474 [Normal] 6.1.1 Loading and Inspecting the Dataset
+P475 [Normal] The implementation began by importing necessary libraries such as Pandas, NumPy, Matplotlib, and Seaborn.
+The CSV dataset was loaded using pandas.read_csv() and inspected for structure, missing values, and data types.
+P476 [Normal] 6.1.2 Data Cleaning
+P477 [Normal] Missing values in the dataset were handled appropriately.
+P478 [Normal] Columns were normalized for consistency.
+P479 [Normal] Numerical columns were validated for correct data types.
+P480 [Normal] 6.1.3 Exploratory Data Analysis (EDA)
+P481 [Normal] Descriptive statistics were calculated to understand the central tendencies and variation in data.
+Key insights include:
+P482 [Normal] Total rows in the dataset
+P483 [Normal] Mean study hours and exam scores
+P484 [Normal] Min–max ranges
+P485 [Normal] 6.1.4 Visualization
+P486 [Normal] The following visualizations were generated:
+P487 [Normal] 1. Bar Chart — Average Exam Score by Group
+P488 [Normal] A bar chart was created using Seaborn to show how different study groups performed:
+P490 [Normal] 2. Correlation Heatmap
+P491 [Normal] The heatmap highlights the relationships between variables such as age, study hours, and exam score.
+P493 [Normal] 3. Trend Line (Regression Plot)
+P494 [Normal] A trend line demonstrated how hours studied relate to exam score with the equation:
+exam_score = 2.49 × hours + 43.77
+P497 [Normal]  6.1.5 Results
+P498 [Normal] The CSV data analysis produced clear insights:
+P499 [Normal] Average Exam Score: 73.40
+P500 [Normal] Average Study Hours: 11.90
+P501 [Normal] Strongest Correlation:
+Hours Studied ↔ Exam Score (0.98)
+P502 [Normal] Best Performing Group:
+Group C (91.67 average score)
+P503 [Normal] These results validate the effectiveness of the implemented analysis pipeline.
+P505 [Normal] ⭐ 6.2 Implementation of Project 2 — Matrix Operations Tool
+P506 [Normal] 6.2.1 Matrix Initialization
+P507 [Normal] Matrices were created using NumPy arrays, either through predefined values or user input.
+Example:
+P508 [Normal] A = np.array([[1, 2], [3, 4]])
+P509 [Normal] B = np.array([[5, 6], [7, 8]])
+P510 [Normal] 6.2.2 Matrix Operations Implemented
+P511 [Normal] 1. Addition & Subtraction
+P512 [Normal] Performed using np.add(A, B) and np.subtract(A, B).
+P513 [Normal] 2. Matrix Multiplication
+P514 [Normal] Executed using np.matmul(A, B) or A @ B.
+P515 [Normal] 3. Transpose Operation
+P516 [Normal] A_T = A.T
+P517 [Normal] 4. Determinant Calculation
+P518 [Normal] det_A = np.linalg.det(A)
+P519 [Normal] 6.2.3 Error Handling
+P520 [Normal] Invalid matrix dimensions
+P521 [Normal] Non-square matrix for determinant
+P522 [Normal] Incorrect user inputs
+P523 [Normal] All were handled using conditional checks.
+P525 [Normal]  6.2.4 Results
+P526 [Normal] The Matrix Operations Tool successfully generated outputs such as:
+P527 [Normal] A + B
+P528 [Normal] A – B
+P529 [Normal] A × B
+P530 [Normal] Transpose of A
+P531 [Normal] Determinant of A
+P533 [Normal] The results validated the accuracy and speed of NumPy-based computation.
+P535 [Normal]  6.3 Implementation of Project 3 — Flask Sentiment Analysis Web Application
+P536 [Normal] 6.3.1 Backend Implementation
+P537 [Normal] The Flask backend was created using:
+P538 [Normal] app.py for routing
+P539 [Normal] templates/index.html for UI
+P540 [Normal] TextBlob for NLP-based sentiment scoring
+P541 [Normal] Flask Route Example
+P542 [Normal] @app.route('/predict', methods=['POST'])
+P543 [Normal] def predict():
+P544 [Normal]     text = request.form['input_text']
+P545 [Normal]     analysis = TextBlob(text)
+P546 [Normal]     polarity = analysis.polarity
+P547 [Normal]     subjectivity = analysis.subjectivity
+P548 [Normal]     return render_template('result.html', polarity=polarity, subjectivity=subjectivity)
+P549 [Normal] 6.3.2 Sentiment Classification Logic
+P550 [Normal] TextBlob provides:
+P551 [Normal] 6.3.3 User Interface (UI)
+P552 [Normal] A simple UI was designed where users can enter text and receive sentiment output instantly.
+P555 [Normal] 6.3.4 Results
+P556 [Normal] Sample results obtained from the sentiment analysis system:
+P557 [Normal] “I love this project” → Positive
+P558 [Normal] “This is terrible” → Negative
+P559 [Normal] “It is okay” → Neutral
+P560 [Normal] The system accurately computed polarity and subjectivity scores for various types of input.
+P562 [Normal]  6.4 Overall Result Summary
+P563 [Normal] All three projects successfully met their objectives and produced correct, interpretable, and efficient results.
+P577 [Normal] Chapter – 7 
+P578 [Heading 1] CONCLUSION AND FUTURE WORK 
+P579 [Heading 1] 7.1 Conclusion 
+P580 [Normal] The internship allowed me to apply theoretical knowledge to practical tasks through three Python-based projects: CSV Data Analysis, Matrix Operations Tool, and a Flask Sentiment Analysis Web App. Each project effectively addressed real-world problems using Python libraries for data analysis, numerical computation, and NLP.
+P581 [Normal] The CSV Analysis project demonstrated how Python can clean, analyze, and visualize datasets. The Matrix Tool showed the efficiency of NumPy in performing fast and accurate linear algebra operations. The Sentiment Analysis app successfully used Flask and TextBlob to classify text sentiment in real time. Overall, the internship strengthened my skills in Python programming, data handling, computation, and web development, and provided experience in building functional and user-friendly applications.
+P583 [Normal]  7.2 Future Work
+P584 [Normal] CSV Data Analysis
+P585 [Normal] Add machine learning models
+P586 [Normal] Auto-generate reports
+P587 [Normal] Build an interactive dashboard
+P588 [Normal] Matrix Operations Tool
+P589 [Normal] Add advanced linear algebra functions
+P590 [Normal] Develop a GUI
+P591 [Normal] Include matrix visualization
+P592 [Normal] Flask Sentiment Analysis App
+P593 [Normal] Use ML/DL models for higher accuracy
+P594 [Normal] Add multilingual support
+P595 [Normal] Provide API access and deploy online
+P615 [Heading 1] REFERENCES 
+P616 [Normal]   Wes McKinney, Python for Data Analysis, O’Reilly Media, 2017.
+P617 [Normal]   NumPy Developers, “NumPy Documentation,” https://numpy.org/doc
+P618 [Normal]   Pandas Development Team, “Pandas Documentation,” https://pandas.pydata.org
+P619 [Normal]   Michael Waskom, “Seaborn: Statistical Data Visualization,” https://seaborn.pydata.org
+P620 [Normal]   John Hunter et al., “Matplotlib: Visualization with Python,” https://matplotlib.org
+P621 [Normal]   Flask Documentation, “Flask Web Framework,” https://flask.palletsprojects.com
+P622 [Normal]   Steven Loria, “TextBlob Documentation,” https://textblob.readthedocs.io
+P623 [Normal]   Jacob Perkins, Python Text Processing with NLTK, Packt Publishing, 2010.
+P624 [Normal]   D. C. Lay, Linear Algebra and Its Applications, Pearson Education.
+P625 [Normal]   Ian Goodfellow, Yoshua Bengio, and Aaron Courville, Deep Learning, MIT Press, 2016.
+P626 [Normal]   Jurafsky, D. & Martin, J., Speech and Language Processing, Pearson, 2019.
+P627 [Normal]   Research papers on EDA, NLP, and Matrix Computation (General academic sources).
+P628 [Normal]   Official Python Documentation, https://docs.python.org
+
+TABLE 0
+SUBMITTED BY:  | SUBMITTED BY:  | SUPERVISED BY: 
+Shreya kasana (225/UCD/013)  | Shreya kasana (225/UCD/013)  | MS. Sangeeta  
+
+ 
+
+TABLE 1
+Output | Meaning
+Polarity < 0 | Negative sentiment
+Polarity = 0 | Neutral sentiment
+Polarity > 0 | Positive sentiment
+
+TABLE 2
+Project | Key Output | Outcome
+CSV Data Analysis | Statistics, graphs & correlations | Achieved meaningful insights
+Matrix Tool | Matrix operations | Accurate and fast computations
+Flask Sentiment App | Text sentiment classification | Real-time prediction achieved
+SECTION 0: page 8.27 x 11.69; margins L0.74 R0.73 T1.22 B0.57
+SECTION 1: page 8.27 x 11.69; margins L0.74 R0.43 T1.19 B0.97
