@@ -14,7 +14,7 @@ for (const button of mobilePanelButtons) {
     if (!phoneLayout.matches) return;
     const panel = button.dataset.mobilePanel;
     for (const group of mobileGroups) group.hidden = group.dataset.mobileGroup !== panel;
-    mobileSheetTitle.textContent = panel === 'products' ? 'Our Products' : 'Explore Contrive_System';
+    mobileSheetTitle.textContent = panel === 'products' ? 'Our Products' : 'Explore Contrive System';
     mobileSheet.showModal();
     button.setAttribute('aria-expanded', 'true');
     document.body.classList.add('mobile-sheet-open');

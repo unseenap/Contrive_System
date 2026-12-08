@@ -23,7 +23,7 @@ function facilityCards() {
 function profile() {
   return '<div class="profile-copy">' +
     '<h2>Company <span>Profile</span></h2>' +
-    '<p>Contrive_System focuses on electrical control panels, power distribution and industrial automation. Explore panel configurations for motor control, utility changeover, building services and process equipment.</p>' +
+    '<p>Contrive System focuses on electrical control panels, power distribution and industrial automation. Explore panel configurations for motor control, utility changeover, building services and process equipment.</p>' +
     button('about.html', 'Read more') + '</div>' +
     '<div class="profile-values">' + principles.map(([title, detail]) =>
       '<article><span class="value-icon" aria-hidden="true">' + icon('check') + '</span><div><h3>' + title + '</h3><p>' + detail + '</p></div></article>'
@@ -40,7 +40,7 @@ function quoteForm(forHome = false) {
   return `
     <section class="quote-section" id="quote">
       <div class="wrap quote-layout">
-        <div><p class="quote-label">Get a quote</p><h2>${forHome ? 'Tell us about your panel project.' : 'Request a project quote.'}</h2><p>Tell us what you need to control, protect or distribute. Include the panel rating, installation environment and project timeline.</p><p class="quote-note">Send your requirements to Contrive_System with your contact details so we can follow up.</p></div>
+        <div><p class="quote-label">Get a quote</p><h2>${forHome ? 'Tell us about your panel project.' : 'Request a project quote.'}</h2><p>Tell us what you need to control, protect or distribute. Include the panel rating, installation environment and project timeline.</p><p class="quote-note">Send your requirements to Contrive System with your contact details so we can follow up.</p></div>
         <form id="quote-form" action="https://formspree.io/f/xzerwnql" method="POST">
           <div class="form-fields">
             <label>Name<input name="Name" autocomplete="name" placeholder="Your name" required maxlength="120"></label>
@@ -75,11 +75,11 @@ function inner(title, content) {
 
 const footer = `
   <div class="wrap footer-grid">
-    <div><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/contrive-symbol.svg" alt="" width="52" height="52"><span><strong>Contrive<span>_</span>System</strong><small>ELECTRICAL CONTROL PANELS</small></span></a><p>Power distribution. Motor control. Industrial automation.</p></div>
+    <div><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/contrive-symbol-on-dark.svg" alt="" width="52" height="52"><span><strong>Contrive System</strong><small>ELECTRICAL CONTROL PANELS</small></span></a><p>Power distribution. Motor control. Industrial automation.</p></div>
     <div><h2>Our Products</h2>${products.slice(3, 8).map(([id, title]) => '<a href="' + link(id) + '">' + title + '</a>').join('')}</div>
     <div><h2>Quick Links</h2><a href="index.html">Home</a><a href="about.html">About Us</a><a href="gallery.html">Gallery</a><a href="catalogue.html">Catalogue</a><a href="contact.html">Contact</a></div>
     <div><h2>Contact Us</h2><p>Prepare a brief for your electrical panel requirement.</p><a class="button" href="quote.html">Get a quote</a></div>
   </div>
-  <div class="footer-bottom"><div class="wrap">© ${new Date().getFullYear()} Contrive_System. All rights reserved.</div></div>`;
+  <div class="footer-bottom"><div class="wrap">© ${new Date().getFullYear()} Contrive System. All rights reserved.</div></div>`;
 
 export { link, photo, heading, button, productCards, facilityCards, profile, blogCards, quoteForm, planningQuestions, inner, footer };

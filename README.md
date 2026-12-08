@@ -2,7 +2,7 @@
 
 <img src="assets/images/brand/contrive-symbol.svg" alt="Contrive System original light bulb logo" width="88" height="88">
 
-# Contrive_System
+# Contrive System
 
 **Electrical control panels · Power distribution · Industrial automation**
 
@@ -52,7 +52,7 @@ Open [localhost:4317](http://localhost:4317) in your browser. You can also open 
 ## Project map
 
 ~~~text
-Contrive_System/
+Contrive System/
 ├── index.html                  Generated homepage
 ├── README.md                   Project guide
 │
@@ -126,9 +126,11 @@ CSS, JavaScript, and image assets are used directly. Refresh the browser after e
 
 ### Brand assets
 
-The header, footer and SVG favicon use `assets/images/brand/contrive-symbol.svg`, traced from the supplied `contrive-original.jpeg`. The white background, orange rings, black bulb and C are retained. The JPEG is only 144 × 148 pixels, so the vector follows its visible contours; it cannot recover detail beyond that source resolution.
+The header uses `assets/images/brand/contrive-symbol.svg`, traced from the supplied `contrive-original.jpeg`, with its background removed. The footer uses `contrive-symbol-on-dark.svg`, with white bulb strokes for contrast. Both retain the orange rings and original geometry. The SVG favicon adapts its bulb strokes to the browser's light/dark preference; matching transparent PNG variants cover both themes. PNG and ICO exports preserve alpha transparency, and PNGs use lossless compression. Apple touch and Android maskable icons retain opaque canvases for their platform-specific use. The JPEG is only 144 × 148 pixels, so the vector follows its visible contours; it cannot recover detail beyond that source resolution.
 
-The same SVG supplies the 512px PNG, 16px and 32px PNG favicons, multi-size ICO, 180px Apple touch icon, and 192px/512px Android icons referenced by `site.webmanifest`. To regenerate, run `python scripts/build-brand-assets.py` (requires NumPy, OpenCV, Pillow, Playwright and installed Google Chrome), then `node scripts/build.mjs`. Normal website builds require only Node.js.
+The same artwork supplies the 512px PNG, square SVG favicon, 16px/32px/48px PNG favicons, multi-size ICO, 120px/152px/167px/180px Apple touch icons, and 192px/512px Android icons. Android also receives padded maskable variants so launcher crops preserve the complete logo. Safari pinned tabs use a monochrome SVG derived from the same paths. Every generated page declares the appropriate variants; `site.webmanifest` lists regular and maskable icons with site-relative launch paths. The website build copies `favicon.ico` and `apple-touch-icon.png` to the project root for automatic discovery.
+
+To regenerate, run `python scripts/build-brand-assets.py` (requires NumPy, OpenCV, Pillow, Playwright and installed Google Chrome), then `node scripts/build.mjs`. Normal website builds require only Node.js.
 
 ## Current status
 
@@ -143,9 +145,9 @@ Interface icons use [Tabler Icons](https://github.com/tabler/tabler-icons), with
 
 <div align="center">
 
-**Contrive_System**  
+**Contrive System**
 Electrical control panels for industrial and commercial applications.
 
-[Back to top](#contrive_system)
+[Back to top](#contrive-system)
 
 </div>

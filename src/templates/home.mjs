@@ -95,7 +95,7 @@ function home() {
           <dl class="home-process-list">
             ${facilities.map(([id, title, detail]) => '<div><dt>' + title + '</dt><dd>' + detail + '</dd></div>').join('')}
           </dl>
-          <a href="about.html" class="home-text-link">About Contrive_System ${arrow}</a>
+          <a href="about.html" class="home-text-link">About Contrive System ${arrow}</a>
         </div>
       </div>
     </section>

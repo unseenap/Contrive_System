@@ -22,8 +22,11 @@ const assetPaths = {
   'mobile-navigation.js': 'assets/js/mobile-navigation.js',
   'home.js': 'assets/js/home.js',
   'assets/contrive-symbol.png': 'assets/images/brand/contrive-symbol.png',
-  ...Object.fromEntries(['contrive-symbol.svg', 'favicon.ico', 'favicon-16x16.png',
-    'favicon-32x32.png', 'apple-touch-icon.png', 'site.webmanifest'].map(name =>
+  ...Object.fromEntries(['contrive-symbol.svg', 'contrive-symbol-on-dark.svg', 'favicon.ico', 'favicon-16x16.png',
+    'favicon-32x32.png', 'favicon-48x48.png', 'favicon.svg', 'safari-pinned-tab.svg',
+    'favicon-dark-16x16.png', 'favicon-dark-32x32.png', 'favicon-dark-48x48.png',
+    'apple-touch-icon-120x120.png', 'apple-touch-icon-152x152.png',
+    'apple-touch-icon-167x167.png', 'apple-touch-icon.png', 'site.webmanifest'].map(name =>
     ['assets/' + name, 'assets/images/brand/' + name])),
 };
 const imageGroups = {

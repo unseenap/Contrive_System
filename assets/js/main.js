@@ -251,7 +251,7 @@ if (form) {
         throw new Error(errors || 'Your enquiry could not be sent. Please try again.');
       }
       form.reset();
-      status.textContent = 'Thank you. Your enquiry has been sent to Contrive_System.';
+      status.textContent = 'Thank you. Your enquiry has been sent to Contrive System.';
       status.dataset.state = 'success';
     } catch (error) {
       status.textContent = error instanceof TypeError || error.name === 'AbortError'

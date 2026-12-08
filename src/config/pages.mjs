@@ -1,12 +1,12 @@
 const sectionDescriptions = {
-  home: 'Explore industrial electrical control panels, power distribution and automation solutions from Contrive_System.',
-  about: 'Learn about Contrive_System and its approach to industrial electrical control equipment.',
-  products: 'Browse the Contrive_System range of power distribution, motor control and automation equipment.',
+  home: 'Explore industrial electrical control panels, power distribution and automation solutions from Contrive System.',
+  about: 'Learn about Contrive System and its approach to industrial electrical control equipment.',
+  products: 'Browse the Contrive System range of power distribution, motor control and automation equipment.',
   gallery: 'Explore illustrative views of electrical panels, switchgear and manufacturing equipment.',
-  catalogue: 'Browse and print the Contrive_System electrical panel catalogue.',
+  catalogue: 'Browse and print the Contrive System electrical panel catalogue.',
   blog: 'Read about control panel selection and preparing an electrical panel enquiry.',
-  contact: 'Prepare a project enquiry for Contrive_System.',
-  quote: 'Send your electrical panel requirements to Contrive_System and request a project quote.',
+  contact: 'Prepare a project enquiry for Contrive System.',
+  quote: 'Send your electrical panel requirements to Contrive System and request a project quote.',
 };
 
 const mainPages = [

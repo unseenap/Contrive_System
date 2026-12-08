@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, copyFileSync } from 'node:fs';
 import { products, productNavigation, productLookup } from '../src/content/products.mjs';
 import { articles, postLink } from '../src/content/articles.mjs';
 import { pagePaths, resolvePageLinks } from '../src/config/paths.mjs';
@@ -10,6 +10,10 @@ import { mobileNavigation } from '../src/templates/mobile-navigation.mjs';
 import { enhanceButtons } from '../src/templates/buttons.mjs';
 
 const projectRoot = new URL('../', import.meta.url);
+// Conventional fallback URLs used by browsers and home-screen launchers.
+for (const name of ['favicon.ico', 'apple-touch-icon.png']) {
+  copyFileSync(new URL('assets/images/brand/' + name, projectRoot), new URL(name, projectRoot));
+}
 const template = readFileSync(new URL('src/templates/layout.html', projectRoot), 'utf8');
 const legacyArticles = JSON.stringify(articles.map((_, index) => pagePaths[postLink(index)]));
 function writePage({ file, section, title, content, description, productId, isDetail = false }) {
@@ -20,7 +24,7 @@ function writePage({ file, section, title, content, description, productId, isDe
   }).join('\n            ');
   const isHome = section === 'home';
   const html = template.replace(/\{\{(\w+)\}\}/g, (_, key) => ({
-    title: isHome ? 'Contrive_System | Electrical Control Panels' : title + ' | Contrive_System',
+    title: isHome ? 'Contrive System | Electrical Control Panels' : title + ' | Contrive System',
     description: (description ?? sectionDescriptions[section]).replaceAll('&', '&amp;').replaceAll('"', '&quot;'),
     content,
     footer,
